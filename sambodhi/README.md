@@ -7,7 +7,7 @@
 
 - **Author**: 釋慧鏡 (Shi Huijing)
 - **License**: [CC BY-NC-SA 4.0](../LICENSE)
-- **Status**: ✅ **Written** — P01–P03 全三篇成稿（二部）。本分區為行軸之末分區，P03 行盡之地為行證兩軸之妙覺接縫（∥ 證軸 TATHAGATA-P01／P10）。
+- **Status**: ✅ **Written** — P01–P03 全三篇成稿（二部）＋成書單行本（bilingual）。本分區為行軸之末分區，P03 行盡之地為行證兩軸之妙覺接縫（∥ 證軸 TATHAGATA-P01／P10）。
 
 ### Published Papers
 
@@ -17,6 +17,13 @@
 
 **Part 2 — 妙覺：佛果與雙軸接縫 · Sublime-Awakening**
 - **P03** [行盡之地](./papers/part2_sublime-awakening/P03_行盡之地.md) / [The Ground Where Walking Ends](./papers/part2_sublime-awakening/P03_the-ground-where-walking-ends.md)
+
+### Book Edition · 成書
+
+降階改寫自 P01–P03 的單行本（非論文再裝訂），bilingual（中文 / English），收於 [`book/`](./book/)：總序、導讀地圖、二部書章（三章）、一座過渡、附錄 A（學術腳註索引）／C（名相對照）。
+
+- **中文** — [`book/`](./book/)：[總序](./book/00_總序.md) · [導讀地圖](./book/00_導讀地圖.md)
+- **English** — [`book/en/`](./book/en/)：[Preface](./book/en/00_preface.md) · [Reading Map](./book/en/00_reading-map.md)
 
 ---
 

@@ -13,9 +13,9 @@
 
 | # | 分區 | Division | 目錄 | 狀態 |
 |---|------|----------|------|------|
-| 1 | 四沙門果 | Four Śrāmaṇa Fruitions | [`sramana/`](./sramana/) | ✅ Complete (P01–P09) |
-| 2 | 佛菩提道（十信→十地） | The Bodhi Path | [`bodhi-path/`](./bodhi-path/) | ✅ Complete (P01–P10) |
-| 3 | 等覺妙覺 | Equal & Sublime Awakening | [`sambodhi/`](./sambodhi/) | ✅ Complete (P01–P03) |
+| 1 | 四沙門果 | Four Śrāmaṇa Fruitions | [`sramana/`](./sramana/) | ✅ Complete (P01–P09 ＋ 成書 book) |
+| 2 | 佛菩提道（十信→十地） | The Bodhi Path | [`bodhi-path/`](./bodhi-path/) | ✅ Complete (P01–P10 ＋ 成書 book) |
+| 3 | 等覺妙覺 | Equal & Sublime Awakening | [`sambodhi/`](./sambodhi/) | ✅ Complete (P01–P03 ＋ 成書 book) |
 
 > **狀態說明**:本 README 釘定**已定案的分區順序與命名**(2026-06-04 定七階位、2026-06-05 整併為三分區:五十二位之十信至十地併入《佛菩提道》)。每分區的真實進度以其目錄 README 為準。
 

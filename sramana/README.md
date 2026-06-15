@@ -7,7 +7,7 @@
 
 - **Author**: 釋慧鏡 (Shi Huijing)
 - **License**: [CC BY-NC-SA 4.0](../LICENSE)
-- **Status**: ✅ **Complete** — 9 papers across 5 parts, bilingual (中文 / English).
+- **Status**: ✅ **Complete** — 9 papers across 5 parts ＋ 成書 book edition, bilingual (中文 / English).
 
 ### Core thesis
 
@@ -33,6 +33,13 @@
 **Part 5 · Arahant(阿羅漢果·向)**
 - **P08** [五上分結盡](./papers/part5_arahant/P08_五上分結盡.md) / [*The Five Higher Fetters Exhausted*](./papers/part5_arahant/P08_the-five-higher-fetters-exhausted.md)
 - **P09** [漏盡之向](./papers/part5_arahant/P09_漏盡之向.md) / [*The Approach to the Exhaustion of Taints*](./papers/part5_arahant/P09_the-approach-to-the-exhaustion-of-taints.md) — ★ **seam paper**, co-read with 證軸 `arhat` P01 at the same 漏盡 instant.
+
+### Book Edition · 成書
+
+降階改寫自 P01–P09 的單行本（非論文再裝訂），bilingual（中文 / English），收於 [`book/`](./book/)：總序、導讀地圖、五部書章（九章）、四座過渡、附錄 A（學術腳註索引）／C（名相對照）。
+
+- **中文** — [`book/`](./book/)：[總序](./book/00_總序.md) · [導讀地圖](./book/00_導讀地圖.md)
+- **English** — [`book/en/`](./book/en/)：[Preface](./book/en/00_preface.md) · [Reading Map](./book/en/00_reading-map.md)
 
 ---
 

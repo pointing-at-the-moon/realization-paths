@@ -7,7 +7,7 @@
 
 - **Author**: 釋慧鏡 (Shi Huijing)
 - **License**: [CC BY-NC-SA 4.0](../LICENSE)
-- **Status**: ✅ **Complete** — P01–P10 全十篇成稿（五部），bilingual（中文 / English）。本分區為行軸第 2 分區（菩薩五十位因位歷程）。
+- **Status**: ✅ **Complete** — P01–P10 全十篇成稿（五部）＋成書單行本（bilingual），中文 / English。本分區為行軸第 2 分區（菩薩五十位因位歷程）。
 
 ### Published Papers
 
@@ -30,6 +30,13 @@
 - **P08** [二至七地](./papers/part5_bhumi/P08_二至七地.md) / [The Second to Seventh Grounds](./papers/part5_bhumi/P08_the-second-to-seventh-grounds.md)
 - **P09** [八地不動](./papers/part5_bhumi/P09_八地不動.md) / [The Eighth Immovable Ground](./papers/part5_bhumi/P09_the-eighth-immovable-ground.md)
 - **P10** [九地十地](./papers/part5_bhumi/P10_九地十地.md) / [The Ninth and Tenth Grounds](./papers/part5_bhumi/P10_the-ninth-and-tenth-grounds.md)
+
+### Book Edition · 成書《佛菩提道》
+
+降階改寫自 P01–P10 的單行本（非論文再裝訂），bilingual（中文 / English），收於 [`book/`](./book/)：總序、導讀地圖、五部書章（十章）、四座過渡、附錄 A（學術腳註索引）／C（名相對照）。
+
+- **中文** — [`book/`](./book/)：[總序](./book/00_總序.md) · [導讀地圖](./book/00_導讀地圖.md)
+- **English** — [`book/en/`](./book/en/)：[Preface](./book/en/00_preface.md) · [Reading Map](./book/en/00_reading-map.md)
 
 ---
 
