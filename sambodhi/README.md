@@ -7,7 +7,7 @@
 
 - **Author**: 釋慧鏡 (Shi Huijing)
 - **License**: [CC BY-NC-SA 4.0](../LICENSE)
-- **Status**: ✅ **Written** — P01–P03 全三篇成稿（二部）＋成書單行本（bilingual）。本分區為行軸之末分區，P03 行盡之地為行證兩軸之妙覺接縫（∥ 證軸 TATHAGATA-P01／P10）。
+- **Status**: ✅ **Complete** — P01–P03 全三篇成稿（二部）＋成書單行本（bilingual）。本分區為行軸之末分區，P03 行盡之地為行證兩軸之妙覺接縫（∥ 證軸 TATHAGATA-P01／P10）。
 
 ### Published Papers
 
