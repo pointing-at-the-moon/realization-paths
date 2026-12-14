@@ -169,7 +169,7 @@ This section clears away three common misreadings bearing on the thesis.
 ---
 
 *Paper:* SAMBODHI-P03 · 行盡之地 · **Equal and Sublime Awakening · Part 2 · Sublime-Awakening**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Realization Paths（行 階位歷程）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《菩薩瓔珞本業經》T1485、《成唯識論》T1585、《大方廣佛華嚴經》T0279）。Pāli 引文採 PTS reference 雙軌標示（本篇未引 Pāli）。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

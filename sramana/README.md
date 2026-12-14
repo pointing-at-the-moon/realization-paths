@@ -43,4 +43,4 @@
 
 ---
 
-*指月 Pointing at the Moon · The Realization Paths · 四沙門果 · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*
+*Waken · The Realization Paths · 四沙門果 · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*

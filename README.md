@@ -37,4 +37,4 @@
 
 ---
 
-*指月 Pointing at the Moon · 信解行證 · 行 Realization · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*
+*Waken · 信解行證 · 行 Realization · 釋慧鏡 (Shi Huijing) · CC BY-NC-SA 4.0*

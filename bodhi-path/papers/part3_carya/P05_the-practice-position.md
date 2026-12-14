@@ -265,7 +265,7 @@ This section clears away four misreadings; the first two bear on the boundary of
 ---
 
 *Paper:* BODHI-P05 · 行位 · **The Bodhi Path · Part 3 · The Ten Practices**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Realization Paths（行 階位歷程）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《大智度論》T1509、《瑜伽師地論》T1579、《攝大乘論》T1593）。善現行配般若標為判攝；後四行配後四度（方便願力智）係清涼疏判教，本篇不採為經文明配。名相依八十華嚴並陳（無癡亂／離癡亂等）。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

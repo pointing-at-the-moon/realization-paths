@@ -204,7 +204,7 @@ This section clears away three misreadings: the first two concern the limits of 
 ---
 
 *Paper:* BODHI-P10 · 九地十地 · **The Bodhi Path · Part 5 · The Ten Grounds**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Realization Paths（行 階位歷程）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522）。末二地名目（善慧·法雲）華嚴系／十地經系兩譯一致。善慧地「無礙說法」與後世所配「四無礙解（法·義·辭·樂說）」之名目，非本輪三源逐字明文，標為後世配判，不擅補。「等覺·妙覺」之為十地與佛地間階位專名係後世（瓔珞經／天台）判教，非三源明文，不擅判。來源 D-3（法雲地受職收束句之 T0279 對應）因行號未核（先前檢索命中之行號實為 T0287 行號），本篇不收、不杜撰，俟回《八十華嚴》〈十地品之六〉重核。十地灌頂受職「墮在佛數」而猶有微智障、佛地別說，其上佛果屬證軸末分區別說。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

@@ -190,7 +190,7 @@ This section clears away three misreadings; the first concerns the documentary n
 ---
 
 *Paper:* BODHI-P08 · 二至七地 · **The Bodhi Path · Part 5 · The Ten Grounds**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Realization Paths（行 階位歷程）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522）。初地譯名「歡喜地／極喜地」、三地「發光地／明地」、四地「焰慧地／焰地」依華嚴系經列名／世親論名義釋並陳；第六現前地名義於本輪來源從略（以「…」略過），不擬補。「俱生惑」配「修道所斷煩惱」標為後出唯識（成唯識論系）之教判，非本輪三本逐字明文（三本作「修道煩惱」而無「俱生起」一詞）。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

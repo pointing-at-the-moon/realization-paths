@@ -208,7 +208,7 @@ This section clears away four misreadings; the first two bear on the documentary
 ---
 
 *Paper:* BODHI-P06 · 迴向 · **The Bodhi Path · Part 4 · The Ten Dedications**
-*Author:* 釋慧鏡 (Shi Huijing) · *Project:* 指月 / Pointing-at-the-Moon · *Series:* The Realization Paths（行 階位歷程）
+*Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
 *CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279）。「三處迴向」標為教相綱攝判、「行不退·三賢之終」標為論藏階位判，皆非華嚴本品逐字成句；第六迴向名相（入一切平等善根／隨順堅固一切善根迴向）依本經總標／別釋並陳。本篇為大乘分區，無巴利雙軌義務；引文均待 CBETA XML 實核。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths
