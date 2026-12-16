@@ -149,8 +149,8 @@ One point must be drawn out: why Paper 9, "the approach to the exhaustion of tai
 ## Cross-Reference Index
 
 - **SRAMANA-P01, "Measuring Fruit by Subtraction," §3.1** (the fruit's substance = cessation-through-discrimination): the "resting aspect" of approach/fruit in this paper's §3.1 is precisely the establishment of that cessation; the non-regress ground in §3.3 likewise inherits P01 §3.3.
-- **SRAMANA-P03, "Entering the Stream: The Severing of the First Three Fetters"** (forthcoming): the first fruit-by-fruit application of the "approach-fruit joint" grammar set here.
-- **SRAMANA-P09, "The Approach to the Exhaustion of Taints" / Attainment axis arhat P01, "The Exhaustion of Taints Is Mastery"** (forthcoming, parallel): this paper's §3.3 already pre-lays the Realization–Attainment seam — the Realization axis writes the final fruit's "approach" (moving aspect), the Attainment axis takes up its "fruit" (resting aspect, mastery).
+- **SRAMANA-P03, "Entering the Stream: The Severing of the First Three Fetters"** (subsequent): the first fruit-by-fruit application of the "approach-fruit joint" grammar set here.
+- **SRAMANA-P09, "The Approach to the Exhaustion of Taints" / Attainment axis arhat P01, "The Exhaustion of Taints Is Mastery"** (parallel): this paper's §3.3 already pre-lays the Realization–Attainment seam — the Realization axis writes the final fruit's "approach" (moving aspect), the Attainment axis takes up its "fruit" (resting aspect, mastery).
 
 ---
 

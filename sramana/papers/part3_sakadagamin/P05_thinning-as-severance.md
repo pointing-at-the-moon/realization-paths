@@ -138,7 +138,7 @@ Closing through the approach-fruit grammar (continuing P02): the once-return *ap
 - **SRAMANA-P01, "Measuring Fruit by Subtraction," §3.1**: this paper's §3.2 "the six grades severed are a true cessation" directly inherits P01's cessation (the substance of the fruit); thinning = partial total-severance, wholly according with measuring fruit by severance.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.3**: this paper's §3.3 closes through the approach-fruit grammar (once-return approach = severing grades one through five; once-return fruit = the sixth grade severed).
 - **SRAMANA-P04, "Irreversibility and the Seven Returns," §3.2**: this paper's §3.3 "one return" is on the same principle as P04's "at most seven returns" — the fixed rebirth-number decreases with the number of grades severed.
-- **SRAMANA-P06, "The Five Lower Fetters Exhausted: The Threshold of the Desire-Realm"** (forthcoming): this paper's §VI foreshadows — the lower three grades also exhausted, the five lower fetters wholly severed, from "thinning" (a reduction of desire-realm binding) to "severance" (the qualitative change of desire-realm binding, no return to the desire-realm).
+- **SRAMANA-P06, "The Five Lower Fetters Exhausted: The Threshold of the Desire-Realm"** (subsequent): this paper's §VI foreshadows — the lower three grades also exhausted, the five lower fetters wholly severed, from "thinning" (a reduction of desire-realm binding) to "severance" (the qualitative change of desire-realm binding, no return to the desire-realm).
 
 ---
 

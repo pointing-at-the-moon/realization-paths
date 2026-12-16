@@ -174,7 +174,7 @@ Closing through the approach-fruit grammar (continuing P02–P03): once the frui
 - **SRAMANA-P01, "Measuring Fruit by Subtraction," §3.3**: this paper's §3.1 "the regress-causing fetter cannot re-arise" directly inherits P01's sense of cessation's non-regress.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.3**: this paper's §3.3 closes through the approach-fruit grammar (non-regress and seven returns = the temporal spread of the stream-fruit's resting aspect).
 - **SRAMANA-P03, "Entering the Stream"**: this paper inherits its "orientation established," and gives the deep treatment of the "non-regress / seven returns" certainty that the irreversibility of orientation necessarily unfolds; the two papers together complete Part 2 (the stream-enterer).
-- **SRAMANA-P05, "The Prelude of Thinning as Severance"** (forthcoming): this paper's §VI foreshadows the next Part's difficulty — how "thinning greed-hatred-delusion," a mark of *not-total* severance, is to be fitted into the subtraction as an independent unit of diminution.
+- **SRAMANA-P05, "The Prelude of Thinning as Severance"** (subsequent): this paper's §VI foreshadows the next Part's difficulty — how "thinning greed-hatred-delusion," a mark of *not-total* severance, is to be fitted into the subtraction as an independent unit of diminution.
 
 ---
 

@@ -171,8 +171,8 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 - **SRAMANA-P01, "Measuring Fruit by Subtraction"**: this paper inherits its master-thesis of "subtraction / fruit measured by severance"; the stream-enterer's criterion lies in severance (orientation), not experience.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.1, §3.3**: this paper's §3.3 closes through the approach-fruit grammar (stream-entry's approach/fruit = the first three being severed / severed-and-abiding), the first fruit-by-fruit application of P02's "approach-fruit joint."
-- **SRAMANA-P04, "Irreversibility and the Seven Returns"** (forthcoming): the deep treatment of the "non-regress / seven returns" face of this paper's §3.3 "flowing without reversal" and §2.1 "at most seven returns" belongs to P04.
-- **SRAMANA-P05, "The Prelude of Thinning as Severance"** (forthcoming): this paper's §VI open question already foreshadows — once orientation is set, how the journey-fetters (sensual greed, ill-will) take "thinning" as their first unit of diminution.
+- **SRAMANA-P04, "Irreversibility and the Seven Returns"** (subsequent): the deep treatment of the "non-regress / seven returns" face of this paper's §3.3 "flowing without reversal" and §2.1 "at most seven returns" belongs to P04.
+- **SRAMANA-P05, "The Prelude of Thinning as Severance"** (subsequent): this paper's §VI open question already foreshadows — once orientation is set, how the journey-fetters (sensual greed, ill-will) take "thinning" as their first unit of diminution.
 
 ---
 

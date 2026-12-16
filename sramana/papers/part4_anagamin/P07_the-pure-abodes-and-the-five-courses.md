@@ -167,7 +167,7 @@ Thus the full picture of the five courses is clear: crossing the desire-realm is
 - **SRAMANA-P01, "Measuring Fruit by Subtraction"**: this paper's §3.1 "severance equal, hence position one" directly inherits P01's master-thesis that "the fruit-position is fixed by which fetters are severed"; the five courses sharing one fruit are exactly a confirmation of fruit measured by severance.
 - **SRAMANA-P06, "The Five Lower Fetters Exhausted"**: this paper inherits its "crossing the desire-realm" change of kind; the spark's "flinging out" figures the crossing (P06), the spark's "extinguishing" figures severing the remainder and final nibbāna (this paper), the two similes continuous.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.3**: this paper's §3.3 closes through the approach-fruit grammar — all five courses lie after the non-return fruit (the resting aspect of the five lower exhausted) and within the arahant-approach (the five higher being severed), the five temporal phases of the arahant-approach.
-- **SRAMANA-P08, "The Five Higher Fetters Exhausted"** (forthcoming): this paper's §VI foreshadows — the "remaining fetters" of the five courses are the five higher; P08 probes head-on the arahant-approach's own object of severance, the five higher, and why the approach halts at the threshold.
+- **SRAMANA-P08, "The Five Higher Fetters Exhausted"** (subsequent): this paper's §VI foreshadows — the "remaining fetters" of the five courses are the five higher; P08 probes head-on the arahant-approach's own object of severance, the five higher, and why the approach halts at the threshold.
 
 ---
 

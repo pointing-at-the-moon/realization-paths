@@ -161,8 +161,8 @@ Closing through the approach-fruit grammar (continuing P02): the non-return *app
 - **SRAMANA-P04, "Irreversibility and the Seven Returns," §3.1**: this paper's §3.1 "binding zeroed, rebirth loses its cause" directly inherits P04's principle that "rebirth requires a binding fetter as cause."
 - **SRAMANA-P05, "Thinning as Severance," §3.3**: this paper inherits its by-grade subtraction (six severed → once-returner), continuing to nine severed → non-returner; and advances the lamp-simile into the "exiting the room" simile.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.3**: this paper's §3.3 closes through the approach-fruit grammar (non-return approach = severing grades seven through nine; non-return fruit = the ninth severed, at the far shore).
-- **SRAMANA-P07, "The Pure Abodes and the Five Courses of Final Nibbāna"** (forthcoming): this paper halts at the single mark of "leaving the desire-realm"; the differentiation after crossing — ascending to the Pure Abodes, the five courses of final nibbāna — belongs to P07.
-- **SRAMANA-P08, "The Five Higher Fetters Exhausted"** (forthcoming): this paper's §V Correction 3 foreshadows — the non-returner crosses the wall of the desire-realm, not that of the form- and formless-realms; the severance of the five higher fetters belongs to P08 (the arahant-approach).
+- **SRAMANA-P07, "The Pure Abodes and the Five Courses of Final Nibbāna"** (subsequent): this paper halts at the single mark of "leaving the desire-realm"; the differentiation after crossing — ascending to the Pure Abodes, the five courses of final nibbāna — belongs to P07.
+- **SRAMANA-P08, "The Five Higher Fetters Exhausted"** (subsequent): this paper's §V Correction 3 foreshadows — the non-returner crosses the wall of the desire-realm, not that of the form- and formless-realms; the severance of the five higher fetters belongs to P08 (the arahant-approach).
 
 ---
 

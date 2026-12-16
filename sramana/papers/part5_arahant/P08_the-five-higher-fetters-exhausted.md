@@ -141,7 +141,7 @@ Closing through the approach-fruit grammar (continuing P02): the moving aspect o
 - **SRAMANA-P06, "The Five Lower Fetters Exhausted," §2.1**: this paper's §2.1 "augmenting the higher, unable to rise beyond" is symmetric with P06's "the five lower make one unable to rise above desire"; the realm bound being higher, the fetter is subtler.
 - **SRAMANA-P03, "Entering the Stream"**: this paper's §3.2 "conceit is the self's shadow" inherits P03's "identity-view = severance of gross self-view" — identity-view severed, the grasping of self not necessarily wholly gone, conceit its subtlest residue.
 - **SRAMANA-P02, "The Hinge of Approach and Fruit," §3.3**: this paper's §3.3 closes through the approach-fruit grammar — the moving aspect of the five higher being severed is the arahant-approach; the fruit's mastery belongs to the Attainment axis.
-- **SRAMANA-P09, "The Approach to the Exhaustion of Taints"** (forthcoming, seam paper): this paper sets out the arahant-approach's "object of severance" (the five higher); P09 walks to this approach's "arrival" (the threshold of the exhaustion of taints), shoulder to shoulder with the Attainment axis's *arhat* P01, "The Exhaustion of Taints Is Mastery," at the same instant of the taints' exhaustion.
+- **SRAMANA-P09, "The Approach to the Exhaustion of Taints"** (subsequent, seam paper): this paper sets out the arahant-approach's "object of severance" (the five higher); P09 walks to this approach's "arrival" (the threshold of the exhaustion of taints), shoulder to shoulder with the Attainment axis's *arhat* P01, "The Exhaustion of Taints Is Mastery," at the same instant of the taints' exhaustion.
 
 ---
 
