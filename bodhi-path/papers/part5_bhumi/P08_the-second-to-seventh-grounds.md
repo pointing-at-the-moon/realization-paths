@@ -174,7 +174,7 @@ This section clears away three misreadings; the first concerns the documentary n
 
 ### II. Modern Scholarship
 
-(This paper cites no modern scholarship; its argument rests wholly on the Buddhist primary sources, following the open-source spirit of "returning to the headwaters." The section of interdisciplinary convergence has been cut. The Yogācāra teaching-mode ascription (the *Cheng weishi lun* tradition) pairing "innate afflictions" with "the afflictions severed on the path of cultivation" is marked by this paper as a later Yogācāra ascription, not adopted as the verbatim wording of the three texts, nor is its treatise-classification unfolded; pending a separate round of Yogācāra-treatise source-gathering or the author's adjudication, this paper does not pre-cite recent Yogācāra studies of the stages of severance. The sixth Manifest Ground's name-gloss is abridged in this round's source, and is not supplied from other recensions.)
+(This paper cites no modern scholarship; its argument rests wholly on the Buddhist primary sources, following the open-source spirit of "returning to the headwaters." The section of interdisciplinary convergence has been cut. The Yogācāra teaching-mode ascription (the *Cheng weishi lun* tradition) pairing "innate afflictions" with "the afflictions severed on the path of cultivation" is marked by this paper as a later Yogācāra ascription, not adopted as the verbatim wording of the three texts, nor is its treatise-classification unfolded; this paper does not pre-cite recent Yogācāra studies of the stages of severance. The sixth Manifest Ground's name-gloss is abridged in this round's source, and is not supplied from other recensions.)
 
 ### III. Index of Canonical Citations
 

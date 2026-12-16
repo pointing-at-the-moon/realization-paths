@@ -184,7 +184,7 @@ This section clears away three misreadings; the first concerns the documentary n
 
 ### II. Modern Scholarship
 
-(This paper cites no modern scholarship; its argument rests wholly on the Buddhist primary sources, following the open-source spirit of "returning to the headwaters." The section of interdisciplinary convergence has been cut. The Yogācāra teaching-mode ascription (the *Cheng weishi lun* tradition) pairing "discriminated afflictions / innate afflictions" with "bonds of view / afflictions of the path of cultivation" is marked by this paper as a later Yogācāra ascription, not adopted as the verbatim wording of the three texts, nor is its treatise-classification unfolded; pending a separate round of Yogācāra-treatise source-gathering or the author's adjudication, this paper does not pre-cite recent Yogācāra studies of the stages of severance.)
+(This paper cites no modern scholarship; its argument rests wholly on the Buddhist primary sources, following the open-source spirit of "returning to the headwaters." The section of interdisciplinary convergence has been cut. The Yogācāra teaching-mode ascription (the *Cheng weishi lun* tradition) pairing "discriminated afflictions / innate afflictions" with "bonds of view / afflictions of the path of cultivation" is marked by this paper as a later Yogācāra ascription, not adopted as the verbatim wording of the three texts, nor is its treatise-classification unfolded; this paper does not pre-cite recent Yogācāra studies of the stages of severance.)
 
 ### III. Index of Canonical Citations
 
