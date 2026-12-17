@@ -179,7 +179,7 @@ This section clears away three common misreadings bearing on the thesis.
 [^7]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 51, "Manifestation of the Tathāgata," T10n0279_p0270b14. Trans. Śikṣānanda. "One-birth-bound bodhisattva" is synonymous with *eka-jāti-pratibaddha*.
 [^8]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Exposition of Meaning" (the stainless-ground passage), T24n1485_p1018b02.
 [^9]: *Renwang Prajñāpāramitā-sūtra* (仁王般若波羅蜜經), fascicle 1, "Chapter on the Bodhisattva's Edification," T08n0245_p0826c15. Trans. Kumārajīva.
-[^10]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a08 (following "hence called the beginningless-nescience-ground" (1022a07)). [The sūtra's own "knows the end / knows both beginning and end" distinction is recorded as is; no ranking is imputed by the author.]
+[^10]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a08 (following "hence called the beginningless-nescience-ground" (1022a07)). [The sūtra's own "knows the end / knows both beginning and end" distinction is recorded as is; no ranking is imputed.]
 [^11]: *Bodhisattva-keyūra-sūtra*, fascicle 1, "Chapter on the Contemplation of the Worthies and Noble Ones" (the sublime-awakening-ground passage), T24n1485_p1015c09.
 
 ## References

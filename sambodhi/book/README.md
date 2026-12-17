@@ -1,6 +1,6 @@
 # sambodhi/book — 《等覺妙覺》成書工作區
 
-行軸 Division 3 之成書（book-phase）目錄。
+行軸第三分區之成書目錄。
 
 - `parts/` — ZH 書章（兩部：等覺／妙覺）
 - `transitions/` — 1 過渡章
