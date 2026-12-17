@@ -40,7 +40,7 @@ This is the ground of the stream-enterer's not falling to lower destinies, bound
 
 ### 2.1 The stream-enterer severs three fetters; his mark is non-falling and at most seven returns
 
-The stream-enterer is defined by the severance of three fetters — the four-fruit definition of the *Saṃyukta-āgama*, fascicle 29, was cited in Paper 1. His *mark* the *Saṃyukta-āgama* fixes in fascicle 2 (sūtra 61):
+The stream-enterer is defined by the severance of three fetters — the four-fruit definition of the *Saṃyukta-āgama*, fascicle 29, was cited in Paper 1. His *mark* the *Saṃyukta-āgama* fixes in fascicle 3 (sūtra 61):
 
 > 比丘！是名須陀洹果，不墮惡道，必定正趣三菩提，七有天人往生，然後究竟苦邊。[^1]
 >
@@ -140,7 +140,7 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 ## Notes
 
-[^1]: *Saṃyukta-āgama*, fascicle 2 (sūtra 61), T02n0099_p0016a12. Collated against the CBETA digital canon.
+[^1]: *Saṃyukta-āgama*, fascicle 3 (sūtra 61), T02n0099_p0016a12. Collated against the CBETA digital canon.
 [^2]: *Saṃyukta-āgama*, fascicle 15 (sūtra 396), T02n0099_p0106c23. The passage of the sunrise-dispelling-darkness simile for gaining the Dharma-eye.
 [^3]: *Saṃyukta-āgama*, fascicle 30 (sūtra 843), T02n0099_p0215b16. The Buddha–Sāriputta dialogue glossing "stream / factors of stream-entry / stream-enterer." The XML interlinear marks: stream = sota, factor of stream-entry = sotāpattiyaṅga, stream-enterer = sotāpanna.
 [^4]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0123a28. By Vasubandhu, trans. Xuanzang.
@@ -150,7 +150,7 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 ### I. Buddhist Primary Sources
 
-- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fascicle 2 sūtra 61, fascicle 15 sūtra 396, fascicle 30 sūtra 843.)
+- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fascicle 3 sūtra 61, fascicle 15 sūtra 396, fascicle 30 sūtra 843.)
 - *Abhidharmakośa-bhāṣya* (阿毘達磨俱舍論). By Vasubandhu, trans. Xuanzang. T29, no. 1558. Chapter on the Latent Defilements (分別隨眠品, fascicle 21); Chapter on the Noble Ones (分別賢聖品, fascicle 23).
 
 ### II. Modern Scholarship
@@ -161,7 +161,7 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Stream-enterer severs three fetters; not falling; trending to awakening; seven returns | SĀ fasc. 2, sūtra 61 | T02n0099_p0016a12 |
+| Stream-enterer severs three fetters; not falling; trending to awakening; seven returns | SĀ fasc. 3, sūtra 61 | T02n0099_p0016a12 |
 | Three fetters exhausted = stream-enterer; grief may still arise yet no regress; sunrise simile, Dharma-eye | SĀ fasc. 15, sūtra 396 | T02n0099_p0106c23 |
 | The stream = eightfold path; four factors of stream-entry; four unshakable confidences | SĀ fasc. 30, sūtra 843 | T02n0099_p0215b16 |
 | Uncontaminated paths = the stream; trending to nibbāna; fore-stream-enterer = first attainment | Kośa fasc. 23 | T29n1558_p0123a28 |

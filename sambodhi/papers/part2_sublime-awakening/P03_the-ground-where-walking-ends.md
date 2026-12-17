@@ -134,7 +134,7 @@ This section clears away three common misreadings bearing on the thesis.
 
 [^1]: *Bodhisattva-keyūra-sūtra*, fascicle 1, "Chapter on the Contemplation of the Worthies and Noble Ones" (the sublime-awakening-ground passage), T24n1485_p1015c09. Trans. Zhu Fonian. Collated against the CBETA digital canon. ★Seam-shared passage (Realization reads arrival, Attainment reads freedom).
 [^2]: Ibid., "Chapter on the Contemplation of the Worthies and Noble Ones" (the six-natures passage), T24n1485_p1012b25. ★Seam-shared passage.
-[^3]: Ibid., T24n1485_p1011b23: "sa-gava-gava buddha, in our tongue 'sublime-awakening,' the unsurpassed ground." Glossing the name "sublime-awakening" as "the unsurpassed ground."
+[^3]: Same fascicle, "Chapter on the Names of the Worthies and Noble Ones," T24n1485_p1011b23: "sa-gava-gava buddha, in our tongue 'sublime-awakening,' the unsurpassed ground." Glossing the name "sublime-awakening" as "the unsurpassed ground."
 [^4]: *Cheng weishi lun*, fascicle 9 (the five stages · the ultimate stage), T31n1585_p0048b14. By Dharmapāla and others, trans. Xuanzang. "Abiding in unsurpassed perfect awakening," "the obscuration cleared and the clarity full" (0048b19). ★Seam-shared passage.
 [^5]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 52, "Manifestation of the Tathāgata, part 3," T10n0279_p0274c29. Trans. Śikṣānanda. "the Tathāgata's full awakening" (0274c29), "without going, without stopping" (0275a02), "in a single thought knowing all dharmas of the three times" (0275a05). ★Seam-shared passage.
 

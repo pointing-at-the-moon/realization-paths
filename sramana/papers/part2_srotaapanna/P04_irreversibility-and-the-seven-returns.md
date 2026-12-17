@@ -48,7 +48,7 @@ The Āgama's wording for the stream-enterer's non-regress is worth dwelling on �
 
 The crux is the final clause: "one does not see… a single thing unsevered, capable of making him take birth back in this world" — searching this noble disciple through, one cannot find any factor "still unsevered, and strong enough to make him take birth back in this world (fall back into the upstream of saṃsāra)." The substance of non-regress is here expressed as an *absence*: the hook that could pull one back is missing. This is precisely the grammar of subtraction — non-regress is not some protection added, but the regress-causing fetter removed.
 
-Fascicle 2 (sūtra 61) lists the three marks positively: "not falling to lower destinies, fixedly trending toward awakening, taking birth among gods and humans seven times, thereafter making an end of suffering."[^2] All three are directional: not falling (the downward road sealed), fixedly trending (the road to the end fixed), seven existences making an end (the journey finite and certain to arrive).
+Fascicle 3 (sūtra 61) lists the three marks positively: "not falling to lower destinies, fixedly trending toward awakening, taking birth among gods and humans seven times, thereafter making an end of suffering."[^2] All three are directional: not falling (the downward road sealed), fixedly trending (the road to the end fixed), seven existences making an end (the journey finite and certain to arrive).
 
 ### 2.2 The treatises' fixing of the seven-return number: the continuum, by this point, must ripen
 
@@ -143,7 +143,7 @@ Closing through the approach-fruit grammar (continuing P02–P03): once the frui
 ## Notes
 
 [^1]: *Saṃyukta-āgama*, fascicle 15 (sūtra 396), T02n0099_p0106c23. "One does not see in that noble disciple a single thing unsevered capable of making him take birth back in this world" (0106c26) is the Āgama's carriage of non-regress.
-[^2]: *Saṃyukta-āgama*, fascicle 2 (sūtra 61), T02n0099_p0016a13. The stream-enterer's three marks: not falling to lower destinies, fixedly trending toward awakening, taking birth among gods and humans seven times.
+[^2]: *Saṃyukta-āgama*, fascicle 3 (sūtra 61), T02n0099_p0016a13. The stream-enterer's three marks: not falling to lower destinies, fixedly trending toward awakening, taking birth among gods and humans seven times.
 [^3]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0123a23, T29n1558_p0123a24. The verse "with the to-be-abandoned-by-cultivation not yet abandoned, abiding in the fruit, at most seven returns," and the prose "'at most' indicates the greatest number of rebirths, for not all stream-enterers undergo seven returns" (0123a26). By Vasubandhu, trans. Xuanzang.
 [^4]: *Abhidharmakośa-bhāṣya*, fascicle 23, T29n1558_p0123b10, T29n1558_p0123b22. "Twenty-eight in all" (0123b11), "like the seven-fold skill and the seven-leaf tree" (0123b12), "the Kāśyapīya scripture distinctly states seven births taken each in the human and divine stations" (0123b19), "the continuum, by this point, must ripen — such is the nature of the noble-path type" (0123b22).
 [^5]: *Abhidharmakośa-bhāṣya*, fascicle 23, T29n1558_p0123c06. The gloss of "the stream-enterer makes an end of suffering": "based on there being, from this point on, no further suffering — the sense of not letting later suffering continue; or 'the end of suffering' means nibbāna" (0123c07).
@@ -152,7 +152,7 @@ Closing through the approach-fruit grammar (continuing P02–P03): once the frui
 
 ### I. Buddhist Primary Sources
 
-- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fascicle 2 sūtra 61, fascicle 15 sūtra 396.)
+- *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fascicle 3 sūtra 61, fascicle 15 sūtra 396.)
 - *Abhidharmakośa-bhāṣya* (阿毘達磨俱舍論). By Vasubandhu, trans. Xuanzang. T29, no. 1558. Chapter on the Noble Ones (分別賢聖品, fascicle 23).
 
 ### II. Modern Scholarship
@@ -163,7 +163,7 @@ Closing through the approach-fruit grammar (continuing P02–P03): once the frui
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Stream-enterer's three marks: not falling, trending, seven existences | SĀ fasc. 2, sūtra 61 | T02n0099_p0016a13 |
+| Stream-enterer's three marks: not falling, trending, seven existences | SĀ fasc. 3, sūtra 61 | T02n0099_p0016a13 |
 | Non-regress carriage: not one thing unsevered capable of making one take birth back | SĀ fasc. 15, sūtra 396 | T02n0099_p0106c23 |
 | Verse: abiding in fruit, at most seven returns; "at most" = maximum not all-undergo-seven | Kośa fasc. 23 | T29n1558_p0123a23 |
 | Twenty-eight in all; seven-fold-skill / seven-leaf-tree similes; Kāśyapīya; continuum must ripen | Kośa fasc. 23 | T29n1558_p0123b10 |
