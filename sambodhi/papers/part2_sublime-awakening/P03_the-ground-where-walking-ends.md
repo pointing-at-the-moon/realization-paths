@@ -160,7 +160,7 @@ This section clears away three common misreadings bearing on the thesis.
 | Ultimate stage = abiding in unsurpassed perfect awakening · obscuration cleared, clarity full | Cheng weishi lun fasc. 9 | T31n1585_p0048b14 |
 | The Tathāgata's full awakening · without going, without stopping · in a single thought knowing all dharmas of the three times | Avataṃsaka (80) fasc. 52, Manifestation | T10n0279_p0274c29 |
 
-## 系列論文交叉引用索引
+## Cross-Reference Index
 
 - **★ Attainment-axis TATHAGATA-P01, "The Ground Where Naming Is Full"** (parallel · second seam paper): this paper reads the same sublime-awakening / buddha-fruit passage in common (the *Keyūra* sublime-awakening ground and six natures, the *Weishi* ultimate stage, the *Avataṃsaka* Tathāgata's full awakening). Realization reads "the arrival of the path's last step," Attainment reads "the freedom with no further step"; two faces of one buddha-fruit. This paper hands the full breadth of sublime-awakening's fruition-virtue to TATHAGATA-P01 to begin. The cross-axis "arrival / freedom" adjudication is held at the seam, not unilaterally settled.
 - **SAMBODHI-P01, "Defined by a Single Remainder"** (this division): this paper carries forward its "equal-awakening as the position off by one" — what is reached when the "one" lacking is severed is this paper's sublime-awakening.
