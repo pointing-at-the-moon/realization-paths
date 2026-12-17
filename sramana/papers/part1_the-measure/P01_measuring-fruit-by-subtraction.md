@@ -187,5 +187,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* SRAMANA-P01 · 斷結量果 · **The Four Śrāmaṇya-phalas · Part 1 · The Measure**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。巴利引文並標經號與 PTS 冊頁。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Saṃyukta-āgama* T0099; *Madhyama-āgama* T0026; *Abhidharmakośa-bhāṣya* T1558). Pāli citations give both the sutta number and the PTS volume and page.
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

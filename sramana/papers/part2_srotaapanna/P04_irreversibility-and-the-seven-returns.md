@@ -181,5 +181,5 @@ Closing through the approach-fruit grammar (continuing P02–P03): once the frui
 *Paper:* SRAMANA-P04 · 不退與七返 · **The Four Śrāmaṇya-phalas · Part 2 · Srotaāpanna**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《阿毘達磨俱舍論》T1558）。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Saṃyukta-āgama* T0099; *Abhidharmakośa-bhāṣya* T1558).
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

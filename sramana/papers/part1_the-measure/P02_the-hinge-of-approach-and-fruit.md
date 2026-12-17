@@ -157,5 +157,5 @@ One point must be drawn out: why Paper 9, "the approach to the exhaustion of tai
 *Paper:* SRAMANA-P02 · 向果相扣 · **The Four Śrāmaṇya-phalas · Part 1 · The Measure**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Saṃyukta-āgama* T0099; *Madhyama-āgama* T0026; *Abhidharmakośa-bhāṣya* T1558).
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

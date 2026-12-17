@@ -223,5 +223,5 @@ This section clears away three misreadings that crowd close upon the thesis.
 *Paper:* BODHI-P01 · 菩薩道不從阿羅漢果接續 · **The Bodhi Path · Part 1 · The Ten Faiths**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《瑜伽師地論》T1579、《大方廣佛華嚴經》T0279、《大智度論》T1509）。本篇為大乘分區，無巴利雙軌義務。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Yogācārabhūmi-śāstra* T1579; *Avataṃsaka-sūtra* T0279; *Mahāprajñāpāramitā-śāstra* T1509).
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

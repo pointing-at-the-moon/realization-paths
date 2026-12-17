@@ -202,5 +202,5 @@ This section clears away three misreadings; the first concerns the documentary n
 *Paper:* BODHI-P07 · 初地見道 · **The Bodhi Path · Part 5 · The Ten Grounds**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522）。初地譯名「歡喜地／極喜地」依華嚴系／尸羅達摩譯並陳；「分別惑／俱生惑」配「見道所斷見縛／修道所斷煩惱」標為後出唯識（成唯識論系）之教判，非本篇所據三本逐字明文（三本作「諸見縛」對「修道煩惱」）。本篇為大乘分區，無巴利雙軌義務。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Mahāvaipulya-buddhāvataṃsaka-sūtra* T0279; *Daśabhūmika-sūtra* T0287; *Daśabhūmika-vyākhyāna* T1522). The renderings of the first ground's name, "Ground of Joy / Ground of Supreme Joy," are set side by side following the *Avataṃsaka* tradition and Śīladharma's translation; the equation of "discriminated afflictions / innate afflictions" with "the bonds of view severed on the path of seeing / the afflictions severed on the path of cultivation" is marked as the classification of later Yogācāra (the *Cheng weishi lun* line), not the verbatim express word of the three texts this paper rests on (which read "the bonds of view" against "the afflictions of the path of cultivation").
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths
