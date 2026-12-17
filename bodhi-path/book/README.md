@@ -1,6 +1,6 @@
 # bodhi-path/book — 《佛菩提道》成書工作區
 
-行軸 Division 2 之成書（book-phase）目錄。
+行軸第二分區之成書目錄。
 
 - `parts/` — ZH 書章（五部：十信／十住／十行／十迴向／十地）
 - `transitions/` — 4 過渡章

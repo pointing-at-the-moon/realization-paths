@@ -1,6 +1,6 @@
 # sramana/book — 《四沙門果》成書工作區
 
-行軸 Division 1 之成書（book-phase）目錄。主綱：`SRAMANA_BOOK_PLAN.md`。
+行軸第一分區之成書目錄。
 
 - `parts/` — ZH 書章（金標準先行）
 - `transitions/` — 4 過渡章
