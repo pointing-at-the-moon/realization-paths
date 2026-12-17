@@ -66,7 +66,7 @@ Vasubandhu marks the citation explicitly — "as a sūtra says" — signalling t
 
 The self-declaration formula at the summit of the four fruits — the arahant's — is likewise cast in the language of subtraction. The Pāli runs *Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā*,[^4] which the Chinese Āgamas habitually render 「我生已盡，梵行已立，所作已辦，不受後有」 — *"Birth is exhausted; the holy life has been lived; what was to be done is done; there is no more coming to any state of being."* The two anchors of the formula — the opening *birth is exhausted* (*khīṇā jāti*) and the closing *no more coming to being* (*nāparaṁ itthattāya*) — are both phrased as negation: *already exhausted*, *no longer*. The arahant does not declare "I have attained some vast radiance"; he declares "here, the fuel of saṃsāra is spent." Even the highest fruit's self-verification is, grammatically, a subtraction.
 
-> ⚠️ A note on the bilingual track. Of the Pāli citations in this paper, only the arahant formula (SN 22.59; PTS: SN iii 66) has been verified against the project's Pāli vault and may carry a PTS reference. The *definitional* formulae for "three fetters → stream-enterer" and "five lower fetters → non-returner" have no Pāli source-text yet ingested into the vault; the exposition therefore relies on the Chinese Āgamas as primary witness, with the Pāli parallels to be supplied on the dual track later. No PTS reference is fabricated here. (See Section V.)
+> ⚠️ A note on the bilingual track. Of the Pāli citations in this paper, only the arahant formula (SN 22.59; PTS: SN iii 66) has been verified against the Pāli source texts held for this edition and may carry a PTS reference. The *definitional* formulae for "three fetters → stream-enterer" and "five lower fetters → non-returner" have no Pāli source text among those held for this edition; the exposition therefore relies on the Chinese Āgamas as primary witness. No PTS reference is fabricated here. (See Section V.)
 
 ## III. The Core Argument
 
@@ -153,7 +153,7 @@ This section clears away three common misreadings bearing on the thesis.
 [^5]: *Abhidharmakośa-bhāṣya*, fascicle 24, T29n1558_p0128b16. 擇滅 = *pratisaṃkhyā-nirodha*, the unconditioned cessation realized by the power of discriminating wisdom.
 [^6]: *Saṃyukta-āgama*, fascicle 14 (the Susīma sūtra), T02n0099_p0097a24.
 [^7]: Ibid., T02n0099_p0097a21.
-[^8]: Ibid., T02n0099_p0097b06. The Pāli parallel to "first know the stability of phenomena, afterward nibbāna" is the Susīma-sutta (SN 12.70; PTS: SN ii 119–128); that Pāli source is not yet ingested into the project vault, to be supplied on the dual track later.
+[^8]: Ibid., T02n0099_p0097b06. The Pāli parallel to "first know the stability of phenomena, afterward nibbāna" is the Susīma-sutta (SN 12.70; PTS: SN ii 119–128); that Pāli source is not among the Pāli texts held for this edition.
 [^9]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0122c08.
 
 ## References
@@ -187,5 +187,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* SRAMANA-P01 · 斷結量果 · **The Four Śrāmaṇya-phalas · Part 1 · The Measure**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（vault 未收者俟後補）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

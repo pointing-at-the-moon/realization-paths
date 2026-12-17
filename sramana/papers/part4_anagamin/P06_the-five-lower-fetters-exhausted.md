@@ -169,5 +169,5 @@ Closing through the approach-fruit grammar (continuing P02): the non-return *app
 *Paper:* SRAMANA-P06 · 五下分結盡 · **The Four Śrāmaṇya-phalas · Part 4 · Anāgāmin**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（vault 未收者俟後補）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths
