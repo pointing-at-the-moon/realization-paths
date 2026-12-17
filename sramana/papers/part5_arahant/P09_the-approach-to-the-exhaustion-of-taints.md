@@ -169,5 +169,5 @@ And this paper, as the *seam paper*, meets the Attainment axis's "The Exhaustion
 *Paper:* SRAMANA-P09 · 漏盡之向 · **The Four Śrāmaṇya-phalas · Part 5 · Arahant**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《長阿含經》T0001、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《長阿含經》T0001、《阿毘達磨俱舍論》T1558）。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

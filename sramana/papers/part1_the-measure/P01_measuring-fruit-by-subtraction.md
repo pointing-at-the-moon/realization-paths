@@ -163,7 +163,7 @@ This section clears away three common misreadings bearing on the thesis.
 - *Saṃyukta-āgama* (雜阿含經). Trans. Guṇabhadra. T02, no. 0099. (Fascicle 14, the Susīma sūtra; fascicle 29, the definition of the four śrāmaṇya-phalas.)
 - *Madhyama-āgama* (中阿含經). Trans. Gautama Saṅghadeva. T01, no. 0026.
 - *Abhidharmakośa-bhāṣya* (阿毘達磨俱舍論). By Vasubandhu, trans. Xuanzang. T29, no. 1558. Chapter on the Noble Ones (分別賢聖品).
-- *Saṃyutta-nikāya*. Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 ed. (SN 22.59 *Anattalakkhaṇa-sutta*, PTS: SN iii 66; SN 12.70 *Susīma-sutta*, PTS: SN ii 119–128, dual-track collation pending.)
+- *Saṃyutta-nikāya*. Mahāsaṅgīti Tipiṭaka Buddhavasse 2500 ed. (SN 22.59 *Anattalakkhaṇa-sutta*, PTS: SN iii 66; SN 12.70 *Susīma-sutta*, PTS: SN ii 119–128.)
 
 ### II. Modern Scholarship
 
@@ -187,5 +187,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* SRAMANA-P01 · 斷結量果 · **The Four Śrāmaṇya-phalas · Part 1 · The Measure**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。Pāli 引文採 PTS reference 雙軌標示（巴利底本未收者不署 PTS）。
+*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《雜阿含經》T0099、《中阿含經》T0026、《阿毘達磨俱舍論》T1558）。巴利引文並標經號與 PTS 冊頁。
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths
