@@ -68,4 +68,4 @@ From the second edition (the event retrofit) onward, every chapter puts the even
 
 ---
 
-*All quotations verified against the CBETA electronic canon; Pāli parallels carry PTS references on the dual-track convention (where a Pāli source has not been verified against the Pāli source texts held for this edition, no PTS reference is asserted, in text or in this index).*
+*All quotations verified against the CBETA electronic canon; Pāli citations give both the sutta number and the PTS volume and page.*
