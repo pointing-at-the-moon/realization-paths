@@ -267,5 +267,5 @@ This section clears away four misreadings; the first two bear on the boundary of
 *Paper:* BODHI-P05 · 行位 · **The Bodhi Path · Part 3 · The Ten Practices**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《大智度論》T1509、《瑜伽師地論》T1579、《攝大乘論》T1593）。善現行配般若標為判攝；後四行配後四度（方便願力智）係清涼疏判教，本篇不採為經文明配。名相依八十華嚴並陳（無癡亂／離癡亂等）。本篇為大乘分區，無巴利雙軌義務。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Avataṃsaka-sūtra* T0279; *Mahāprajñāpāramitā-śāstra* T1509; *Yogācārabhūmi-śāstra* T1579; *Mahāyāna-saṃgraha* T1593). The assignment of the Practice of Excellent Manifestation to wisdom is marked as an exegetical assignment; the assignment of the latter four practices to the latter four perfections (means, vow, power, knowledge) is the classification of Chengguan's commentary, which this paper does not adopt as an express assignment of the sūtra. Names are set side by side following the 80-fascicle *Avataṃsaka* ("free-from-confusion / leaving-confusion," and the like).
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

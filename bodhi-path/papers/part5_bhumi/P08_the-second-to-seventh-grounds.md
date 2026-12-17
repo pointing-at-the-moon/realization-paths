@@ -192,5 +192,5 @@ This section clears away three misreadings; the first concerns the documentary n
 *Paper:* BODHI-P08 · 二至七地 · **The Bodhi Path · Part 5 · The Ten Grounds**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《大方廣佛華嚴經》T0279、《十地經》T0287、《十地經論》T1522）。初地譯名「歡喜地／極喜地」、三地「發光地／明地」、四地「焰慧地／焰地」依華嚴系經列名／世親論名義釋並陳。「俱生惑」配「修道所斷煩惱」標為後出唯識（成唯識論系）之教判，非本篇所據三本逐字明文（三本作「修道煩惱」而無「俱生起」一詞）。本篇為大乘分區，無巴利雙軌義務。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Mahāvaipulya-buddhāvataṃsaka-sūtra* T0279; *Daśabhūmika-sūtra* T0287; *Daśabhūmika-vyākhyāna* T1522). The renderings "Ground of Joy / Ground of Supreme Joy" for the first ground, "Light-Emitting / Radiance" for the third, and "Blazing-Wisdom / Flaming" for the fourth are set side by side following the sūtra listing of the *Avataṃsaka* tradition and Vasubandhu's gloss on the names. The equation of "innate afflictions" with "the afflictions severed on the path of cultivation" is marked as the classification of later Yogācāra (the *Cheng weishi lun* line), not the verbatim express word of the three texts this paper rests on (which say "afflictions of the path of cultivation" without the term "innate-arising").
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

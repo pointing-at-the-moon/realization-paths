@@ -2,7 +2,7 @@
 
 To keep the main text clean, all canonical numbering and source details were left out of it. This appendix restores them—a chapter-by-chapter list of sources for the reader willing to check further and go deeper.
 
-The index follows the order of the book's chapters; each chapter lists the sūtras and treatises it rests on. Numbering conventions: **T** designates the Taishō Tripiṭaka; page-column-line anchors (e.g. T10n0279_p0084a20) follow the CBETA electronic canon, for verbatim verification. Sūtras relied on: the *Avataṃsaka-sūtra* in eighty fascicles (tr. Śikṣānanda, Tang; T0279); the *Bodhisattva-keyūra-sūtra* (tr. Zhu Fonian, Yao-Qin; T1485); the *Śūraṅgama-sūtra* (tr. Pāramiti, Tang; T0945); the *Daśabhūmika-sūtra* (tr. Śīladharma, Tang; T0287). Treatises: the *Yogācārabhūmi* (taught by Maitreya, tr. Xuanzang; T1579); the *Mahāprajñāpāramitā-śāstra* (Nāgārjuna, tr. Kumārajīva; T1509); the *Mahāyāna-saṃgraha* (Asaṅga, tr. Paramārtha; T1593); the *Daśabhūmika-vyākhyāna* (Vasubandhu, tr. Bodhiruci et al.; T1522). As a Mahāyāna volume, this book carries no Pāli double-track obligation.
+The index follows the order of the book's chapters; each chapter lists the sūtras and treatises it rests on. Numbering conventions: **T** designates the Taishō Tripiṭaka; page-column-line anchors (e.g. T10n0279_p0084a20) follow the CBETA electronic canon, for verbatim verification. Sūtras relied on: the *Avataṃsaka-sūtra* in eighty fascicles (tr. Śikṣānanda, Tang; T0279); the *Bodhisattva-keyūra-sūtra* (tr. Zhu Fonian, Yao-Qin; T1485); the *Śūraṅgama-sūtra* (tr. Pāramiti, Tang; T0945); the *Daśabhūmika-sūtra* (tr. Śīladharma, Tang; T0287). Treatises: the *Yogācārabhūmi* (taught by Maitreya, tr. Xuanzang; T1579); the *Mahāprajñāpāramitā-śāstra* (Nāgārjuna, tr. Kumārajīva; T1509); the *Mahāyāna-saṃgraha* (Asaṅga, tr. Paramārtha; T1593); the *Daśabhūmika-vyākhyāna* (Vasubandhu, tr. Bodhiruci et al.; T1522).
 
 ---
 
@@ -72,4 +72,4 @@ The index follows the order of the book's chapters; each chapter lists the sūtr
 
 ---
 
-*All quotations in this book are checked against the CBETA electronic canon. Wherever a name belongs to the classifiers rather than the verbatim scripture (the proper names of the three non-regresses, the threefold scheme of dedication, the discriminated/innate matching, the four discernments, equal and sublime awakening), the boundary is noted where used in the main text and recorded under "variances" above. As a Mahāyāna volume, this book carries no Pāli double-track obligation.*
+*All quotations in this book are checked against the CBETA electronic canon. Wherever a name belongs to the classifiers rather than the verbatim scripture (the proper names of the three non-regresses, the threefold scheme of dedication, the discriminated/innate matching, the four discernments, equal and sublime awakening), the boundary is noted where used in the main text and recorded under "variances" above.*

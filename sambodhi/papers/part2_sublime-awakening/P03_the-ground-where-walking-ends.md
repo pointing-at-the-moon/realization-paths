@@ -171,5 +171,5 @@ This section clears away three common misreadings bearing on the thesis.
 *Paper:* SAMBODHI-P03 · 行盡之地 · **Equal and Sublime Awakening · Part 2 · Sublime-Awakening**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《菩薩瓔珞本業經》T1485、《成唯識論》T1585、《大方廣佛華嚴經》T0279）。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Bodhisattva-keyūra-sūtra* T1485; *Cheng weishi lun* T1585; *Avataṃsaka-sūtra* T0279).
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths

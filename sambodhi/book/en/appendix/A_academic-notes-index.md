@@ -2,7 +2,7 @@
 
 To keep the main text clean, all canonical numbering and source details were left out of it. This appendix restores them—a chapter-by-chapter list of sources for the reader willing to check further and go deeper.
 
-The index follows the order of the book's chapters; each chapter lists the sūtras and treatises it rests on. Numbering conventions: **T** designates the Taishō Tripiṭaka; page-column-line anchors (e.g. T24n1485_p1022a08) follow the CBETA electronic canon, for verbatim verification. Sūtras relied on: the *Bodhisattva-keyūra-sūtra* (tr. Zhu Fonian, Yao-Qin; T1485); the *Renwang Prajñā-sūtra* (tr. Kumārajīva, Yao-Qin; T0245); the *Avataṃsaka-sūtra* in eighty fascicles (tr. Śikṣānanda, Tang; T0279). Treatises: the *Yogācārabhūmi* (taught by Maitreya, tr. Xuanzang; T1579); the *Cheng weishi lun* (Dharmapāla et al., tr. Xuanzang; T1585); the *Mahāprajñāpāramitā-śāstra* (Nāgārjuna, tr. Kumārajīva; T1509). As a Mahāyāna volume, this book carries no Pāli double-track obligation.
+The index follows the order of the book's chapters; each chapter lists the sūtras and treatises it rests on. Numbering conventions: **T** designates the Taishō Tripiṭaka; page-column-line anchors (e.g. T24n1485_p1022a08) follow the CBETA electronic canon, for verbatim verification. Sūtras relied on: the *Bodhisattva-keyūra-sūtra* (tr. Zhu Fonian, Yao-Qin; T1485); the *Renwang Prajñā-sūtra* (tr. Kumārajīva, Yao-Qin; T0245); the *Avataṃsaka-sūtra* in eighty fascicles (tr. Śikṣānanda, Tang; T0279). Treatises: the *Yogācārabhūmi* (taught by Maitreya, tr. Xuanzang; T1579); the *Cheng weishi lun* (Dharmapāla et al., tr. Xuanzang; T1585); the *Mahāprajñāpāramitā-śāstra* (Nāgārjuna, tr. Kumārajīva; T1509).
 
 ---
 
@@ -29,4 +29,4 @@ The index follows the order of the book's chapters; each chapter lists the sūtr
 
 ---
 
-*All quotations in this book are collated against the CBETA electronic canon. Wherever a name belongs to the classifiers rather than the letter of the scriptures (the integer fifty-two; the phrase "primal nescience"), the main text marks the boundary where it borrows them, and the "Variances" of each chapter record the details. As a Mahāyāna volume, this book carries no Pāli double-track obligation.*
+*All quotations in this book are collated against the CBETA electronic canon. Wherever a name belongs to the classifiers rather than the letter of the scriptures (the integer fifty-two; the phrase "primal nescience"), the main text marks the boundary where it borrows them, and the "Variances" of each chapter record the details.*

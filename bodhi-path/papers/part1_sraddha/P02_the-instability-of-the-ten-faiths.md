@@ -206,5 +206,5 @@ This section clears away three misreadings that crowd close upon the thesis, two
 *Paper:* BODHI-P02 · 十信的不定性 · **The Bodhi Path · Part 1 · The Ten Faiths**
 *Author:* 釋慧鏡 (Shi Huijing) · *Project:* Waken · *Series:* The Realization Paths（行 階位歷程）
 *License:* CC BY-NC-SA 4.0
-*CBETA collation:* 全文引用均依 CBETA 電子佛典核校（《菩薩瓔珞本業經》T1485、《大佛頂首楞嚴經》T0945）；十信名目異同依大正藏校勘記並陳。本篇為大乘分區，無巴利雙軌義務。
+*CBETA collation:* All quotations are collated against the CBETA electronic canon (*Bodhisattva-keyūra-sūtra* T1485; *Śūraṅgama-sūtra* T0945); variants among the names of the Ten Faiths are set side by side according to the Taishō collation notes.
 *Repository:* https://github.com/pointing-at-the-moon/realization-paths
