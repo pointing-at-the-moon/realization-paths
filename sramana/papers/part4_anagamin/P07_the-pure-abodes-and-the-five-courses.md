@@ -52,9 +52,9 @@ Note the structure: all five share "the five lower fetters exhausted" as common 
 
 The same differentiation the *Madhyama-āgama*, fascicle 2 (the Sūtra on Where the Good Go, Chapter of the Seven Dharmas), depicts with the "seven destinations of the good" matched to seven similes of "iron-fire scattering sparks," opening the five into seven:
 
-> 少慢未盡，五下分結已斷，得中般涅槃，是謂第一善人所往至處……〔鐵火迸星〕纔燃便滅……上已即滅……墮地而滅……得生般涅槃……得行般涅槃……得無行般涅槃……得上流阿迦膩吒般涅槃，是謂第七善人所往至處。[^2]
+> 〔鐵火迸星〕纔燃便滅……少慢未盡，五下分結已斷，得中般涅槃，是謂第一善人所往至處……上已即滅……墮地而滅……得生般涅槃……得行般涅槃……得無行般涅槃……得上流阿迦膩吒般涅槃，是謂第七善人所往至處。[^2]
 >
-> *"Conceit not yet wholly gone, the five lower fetters already severed, one attains in-between final nibbāna — this is the destination of the first good person… [iron-fire scattering sparks] extinguished just as it kindles… extinguished having risen… extinguished on falling to the ground… attains on-rebirth final nibbāna… with-exertion… without-exertion… attains upstream Akaniṣṭha final nibbāna — this is the destination of the seventh good person."*
+> *"[Iron-fire scattering sparks] extinguished just as it kindles… conceit not yet wholly gone, the five lower fetters already severed, one attains in-between final nibbāna — this is the destination of the first good person… extinguished having risen… extinguished on falling to the ground… attains on-rebirth final nibbāna… with-exertion… without-exertion… attains upstream Akaniṣṭha final nibbāna — this is the destination of the seventh good person."*
 
 "Iron glowing white-hot, struck with a hammer, sparks flying into the air" — sparks of a struck red-hot iron. The sparks are extinguished at varying speeds: extinguished just as they kindle (swiftest), extinguished having risen, extinguished on falling to the ground… up to landing far off and extinguished only after long. This figures the speed-differences of the five courses (opened into seven): the in-between attainer like a spark extinguished just as it kindles (final nibbāna in the intermediate state), the upstream one like a spark flung far and extinguished only after long (attaining nibbāna only after successive ascent). The simile's beauty is that it depicts purely *a difference of speed* (one and the same spark, extinguished sooner or later), not *a difference in the size of the fire* (not high-and-low) — exactly fitting "one and the same position, arrival sooner or later." "Upstream Akaniṣṭha" is the upstream one ending in Akaniṣṭha (= 色究竟, the highest Pure Abode).
 
@@ -134,9 +134,9 @@ Thus the full picture of the five courses is clear: crossing the desire-realm is
 
 ## Notes
 
-[^1]: *Saṃyukta-āgama*, fascicle 27 (sūtra 736, the seven fruits of the seven factors of awakening), T02n0099_p0196c14. The five courses listed in sequence on the premise of the five lower fetters exhausted; scriptural sequence here: in-between, on-rebirth, without-exertion, with-exertion, upstream (without-exertion before with-exertion). Collated against the CBETA digital canon.
-[^2]: *Madhyama-āgama*, fascicle 2 (the Sūtra on Where the Good Go, Chapter of the Seven Dharmas), T01n0026_p0427a22. The seven iron-fire-spark similes matched to the seven destinations of the good (the five courses opened into seven, the in-between divided into near/middle/far three); "upstream Akaniṣṭha final nibbāna" = the upstream course ending in Akaniṣṭha.
-[^3]: *Abhidharmakośa-bhāṣya*, fascicle 8 (Chapter on the World), T29n1558_p0041a20. The eight fourth-jhāna heavens, the last five (無煩, 無熱, 善現, 善見, 色究竟) being the five Pure Abodes. By Vasubandhu, trans. Xuanzang.
+[^1]: *Saṃyukta-āgama*, fascicle 27 (sūtra 736, the seven fruits of the seven factors of awakening), T02n0099_p0196c15. The five courses listed in sequence on the premise of the five lower fetters exhausted; scriptural sequence here: in-between, on-rebirth, without-exertion, with-exertion, upstream (without-exertion before with-exertion). Collated against the CBETA digital canon.
+[^2]: *Madhyama-āgama*, fascicle 2 (the Sūtra on Where the Good Go, Chapter of the Seven Dharmas), T01n0026_p0427a22. The seven iron-fire-spark similes matched to the seven destinations of the good (the five courses opened into seven, the in-between divided into near/middle/far three); "upstream Akaniṣṭha final nibbāna" (0427c14) = the upstream course ending in Akaniṣṭha.
+[^3]: *Abhidharmakośa-bhāṣya*, fascicle 8 (Chapter on the World), T29n1558_p0041a19. The eight fourth-jhāna heavens, the last five (無煩, 無熱, 善現, 善見, 色究竟) being the five Pure Abodes. By Vasubandhu, trans. Xuanzang.
 [^4]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0124b06. The verse and prose definitions of the five courses; treatise-verse sequence here: in-between, on-rebirth, with-exertion, without-exertion, upstream (with-exertion before without-exertion, differing from the scriptural sequence in [^1]).
 [^5]: *Abhidharmakośa-bhāṣya*, fascicle 24, T29n1558_p0124c06. The upstream terminus: Akaniṣṭha (wisdom-inclined, with mixed cultivation) / the Peak of Existence (concentration-inclined); the three modes of ascent: full-leap, half-leap, death-at-all-stations.
 
@@ -156,9 +156,9 @@ Thus the full picture of the five courses is clear: crossing the desire-realm is
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Five courses co-listed; five lower exhausted as premise (scriptural sequence, without-exertion first) | SĀ fasc. 27, sūtra 736 | T02n0099_p0196c14 |
+| Five courses co-listed; five lower exhausted as premise (scriptural sequence, without-exertion first) | SĀ fasc. 27, sūtra 736 | T02n0099_p0196c15 |
 | Seven destinations of the good; iron-fire-spark simile; upstream Akaniṣṭha | MĀ fasc. 2, Where the Good Go | T01n0026_p0427a22 |
-| The eight fourth-jhāna heavens; the last five are the Pure Abodes | Kośa fasc. 8 | T29n1558_p0041a20 |
+| The eight fourth-jhāna heavens; the last five are the Pure Abodes | Kośa fasc. 8 | T29n1558_p0041a19 |
 | Definitions of the five courses; nibbāna in the intermediate state; treatise-verse sequence with-exertion first | Kośa fasc. 24 | T29n1558_p0124b06 |
 | Upstream terminus Akaniṣṭha / Peak of Existence; full-leap, half-leap, death-at-all-stations | Kośa fasc. 24 | T29n1558_p0124c06 |
 

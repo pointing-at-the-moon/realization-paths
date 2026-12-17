@@ -162,12 +162,12 @@ This section clears away three common misreadings bearing on the thesis.
 [^2]: *Yogācārabhūmi-śāstra*, fascicle 34, T30n1579_p0477a01.
 [^3]: *Cheng weishi lun* (成唯識論), fascicle 9, T31n1585_p0053c19. By Dharmapāla and others, trans. Xuanzang.
 [^4]: *Cheng weishi lun*, fascicle 10 (ultimate stage · the "perfected-fruit transformation" of the transformation-of-basis), T31n1585_p0054c12.
-[^5]: *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經), fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a06. Trans. Zhu Fonian. [The sūtra takes the "beginningless-nescience-ground" as the last root-nescience severed; "the adamantine cognition knows the end but not the beginning, only a Buddha knows both" is recorded as is; no ranking is imputed by the author.]
+[^5]: *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經), fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a06. Trans. Zhu Fonian. [The sūtra takes the "beginningless-nescience-ground" (1022a07) as the last root-nescience severed; "the adamantine cognition knows that this, in its single-marked arising, has an end, yet does not know its beginning… only a Buddha knows both beginning and end" (1022a08) is recorded as is; no ranking is imputed by the author.]
 [^6]: *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 47, "Exposition of the Samādhis," T25n1509_p0400b22. By Nāgārjuna, trans. Kumārajīva.
-[^7]: *Cheng weishi lun*, fascicle 10 (ultimate stage · the gradual-and-sudden severing of the two hindrances), T31n1585_p0054b01.
-[^8]: *Mahāprajñāpāramitā-śāstra*, fascicle 47, T25n1509_p0400b22 (same passage as [^6]: "the trainee's last mind · successively attains the three awakenings").
+[^7]: *Cheng weishi lun*, fascicle 10 (ultimate stage · the gradual-and-sudden severing of the two hindrances), T31n1585_p0054a29.
+[^8]: *Mahāprajñāpāramitā-śāstra*, fascicle 47, T25n1509_p0400b22 (same passage as [^6]: "the trainee's last mind … successively attains the three awakenings" (0400b24)).
 [^9]: *Cheng weishi lun*, fascicle 10, T31n1585_p0054b05.
-[^10]: *Cheng weishi lun*, fascicle 10 (the "[alternative] interpretation" that "the residual contaminants… are cast off only when the path of liberation arises"), T31n1585_p0055a27. Recorded as one of the treatise's variant views.
+[^10]: *Cheng weishi lun*, fascicle 10 (the "[alternative] interpretation" that "the residual contaminants… are cast off only when the path of liberation arises"), T31n1585_p0055b01. Recorded as one of the treatise's variant views.
 
 ## References
 
@@ -191,10 +191,10 @@ This section clears away three common misreadings bearing on the thesis.
 | Innate subtle cognitive-hindrance & spontaneous affective-hindrance seeds severed at once; enters Tathāgata-stage | Cheng weishi lun fasc. 9 | T31n1585_p0053c19 |
 | Perfected-fruit transformation; adamantine concentration manifesting forever severs coarse-heaviness, suddenly realizes the fruit | Cheng weishi lun fasc. 10 | T31n1585_p0054c12 |
 | Beginningless-nescience-ground; adamantine cognition knows the end not the beginning; flows into the ocean-ground of sublime-awakening | Keyūra fasc. 2, Great Assembly | T24n1485_p1022a06 |
-| In one instant the three realms severed at once; cognitive-hindrance seeds all severed in one instant | Cheng weishi lun fasc. 10 | T31n1585_p0054b01 |
+| In one instant the three realms severed at once; cognitive-hindrance seeds all severed in one instant | Cheng weishi lun fasc. 10 | T31n1585_p0054a29 |
 | Two vehicles must arouse uninterrupted & liberation separately; bodhisattva severs-and-realizes instant after instant | Cheng weishi lun fasc. 10 | T31n1585_p0054b05 |
 | Adamantine-like samādhi; the trainee's last mind; breaks defilement with nothing left over | Śāstra fasc. 47 | T25n1509_p0400b22 |
-| Residual contaminants cast off only when the path of liberation arises (an alternative interpretation) | Cheng weishi lun fasc. 10 | T31n1585_p0055a27 |
+| Residual contaminants cast off only when the path of liberation arises (an alternative interpretation) | Cheng weishi lun fasc. 10 | T31n1585_p0055b01 |
 
 ---
 

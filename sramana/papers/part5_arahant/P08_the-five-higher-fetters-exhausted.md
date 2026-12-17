@@ -46,7 +46,7 @@ The name and enumeration of "the five higher fetters" are the treatises' establi
 >
 > *"The higher-augmenting are also five: the two greeds for form and the formless, restlessness, conceit, ignorance — because they make one unable to rise beyond the higher. Treatise: while these five are unsevered, they make beings unable to rise beyond the higher realms. Because they augment the higher realms, they are named the higher-augmenting fetters."*
 
-The five higher fetters = greed for form, greed for the formless, restlessness, conceit, ignorance; the sense of their name lies in "augmenting the higher realms, making beings unable to rise beyond the higher" — just as the five lower fetters "make one unable to rise above the desire-realm" (cited in P06), the five higher make beings unable to rise beyond the *upper two realms* (form and formless). Note the symmetry: the five lower bind to the desire-realm (unable to rise above desire), the five higher bind to the upper realms (unable to rise above the higher). The realm bound being higher (the absorptive states of the form- and formless-realms), the fetter is naturally *subtler* than the desire-realm's gross affliction — this is the structural root of the five higher's difficulty (3.1).
+The five higher fetters = greed for form, greed for the formless, restlessness, conceit, ignorance; the sense of their name lies in "augmenting the higher realms" (T29n1558_p0109a24), "making beings unable to rise beyond the higher realm" (T29n1558_p0109a23) — just as the five lower fetters "make one unable to rise above the desire-realm" (cited in P06), the five higher make beings unable to rise beyond the *upper two realms* (form and formless). Note the symmetry: the five lower bind to the desire-realm (unable to rise above desire), the five higher bind to the upper realms (unable to rise above the higher). The realm bound being higher (the absorptive states of the form- and formless-realms), the fetter is naturally *subtler* than the desire-realm's gross affliction — this is the structural root of the five higher's difficulty (3.1).
 
 ### 2.2 The Āgama's substantive listing: the perception of impermanence severs the higher-realm fetters
 
@@ -56,7 +56,7 @@ The *term* "five higher fetters" does not appear in the Āgamas; yet their *cont
 >
 > *"The perception of impermanence, cultivated and much cultivated, can sever all sensual greed, greed for form, greed for the formless, restlessness, conceit, ignorance."*
 
-This sentence takes "the cultivation of the perception of impermanence" as what severs, and lists what is severed: sensual greed, greed for form, greed for the formless, restlessness, conceit, ignorance. Of these, greed for form, greed for the formless, restlessness, conceit, ignorance are the five content-items of the five higher fetters; only the sūtra lists "sensual greed" together, making six, without the enumerated terminological cut of "the five higher fetters." This shows precisely: the Āgamas have the *content* (the names of the higher-realm fetters), while "the five higher fetters" as an *enumerated term* is the treatises' matter.
+This sentence takes the cultivation of the perception of impermanence as what severs, and lists what is severed: sensual greed, greed for form, greed for the formless, restlessness, conceit, ignorance. Of these, greed for form, greed for the formless, restlessness, conceit, ignorance are the five content-items of the five higher fetters; only the sūtra lists "sensual greed" together, making six, without the enumerated terminological cut of "the five higher fetters." This shows precisely: the Āgamas have the *content* (the names of the higher-realm fetters), while "the five higher fetters" as an *enumerated term* is the treatises' matter.
 
 Worth special note is the means of severance: "the perception of impermanence." To sever the subtlest five higher fetters, what is used is no gross antidote but "the perception of impermanence" — contemplating the impermanence of all (including upper-realm meditative bliss, including "self"). Scripture depicts it with three similes: like a farmer deep-ploughing to root out the grass (to the root), like shaking cut grass so the withered all fall, like a fierce wind shaking the branch so the mango fruits all drop. All three depict "falling from the root" — not trimming the branches and leaves (gross antidote) but stirring the very root (the subtlest wisdom), so that the most hidden graspings fall of themselves. This tallies closely with "the last five walls need the subtlest wisdom" (3.3).
 
@@ -115,7 +115,7 @@ Closing through the approach-fruit grammar (continuing P02): the moving aspect o
 ## Notes
 
 [^1]: *Abhidharmakośa-bhāṣya*, fascicle 21 (Chapter on the Latent Defilements, part 3), T29n1558_p0109a21. The verse and prose on the five higher fetters: "The higher-augmenting are also five: the two greeds for form and the formless, restlessness, conceit, ignorance, because they make one unable to rise beyond the higher… because they augment the higher realms, they are named the higher-augmenting fetters." By Vasubandhu, trans. Xuanzang.
-[^2]: *Saṃyukta-āgama*, fascicle 10 (the impermanence-perception sūtra, sūtra 270), T02n0099_p0070c04. "The perception of impermanence, cultivated and much cultivated, can sever all sensual greed, greed for form, greed for the formless, restlessness, conceit, ignorance"; three similes: deep-ploughing to root out the grass, shaking cut grass so the withered fall, a fierce wind shaking the branch so the mango fruits drop. The sūtra lists the fetter-names substantively (and with sensual greed as six), not using the enumerated term "five higher fetters." Collated against the CBETA digital canon.
+[^2]: *Saṃyukta-āgama*, fascicle 10 (the impermanence-perception sūtra, sūtra 270), T02n0099_p0070c03. "The perception of impermanence, cultivated and much cultivated, can sever all sensual greed, greed for form, greed for the formless, restlessness, conceit, ignorance"; three similes: deep-ploughing to root out the grass, shaking cut grass so the withered fall, a fierce wind shaking the branch so the mango fruits drop. The sūtra lists the fetter-names substantively (and with sensual greed as six), not using the enumerated term "five higher fetters." Collated against the CBETA digital canon.
 
 ## References
 
@@ -133,7 +133,7 @@ Closing through the approach-fruit grammar (continuing P02): the moving aspect o
 | Point | Source | CBETA id |
 |---|---|---|
 | Five higher fetters enumerated term; augmenting the higher, unable to rise beyond | Kośa fasc. 21 | T29n1558_p0109a21 |
-| Perception of impermanence severs greed for form/formless, restlessness, conceit, ignorance (substantive listing; three root-severing similes) | SĀ fasc. 10, sūtra 270 | T02n0099_p0070c04 |
+| Perception of impermanence severs greed for form/formless, restlessness, conceit, ignorance (substantive listing; three root-severing similes) | SĀ fasc. 10, sūtra 270 | T02n0099_p0070c03 |
 
 ## Cross-Reference Index
 
