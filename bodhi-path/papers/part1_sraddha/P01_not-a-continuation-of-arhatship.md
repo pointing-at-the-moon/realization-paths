@@ -68,7 +68,7 @@ The decisive clause is the last: the bodhisattva, "though long due for nirvāṇ
 
 ### 2.2 Two parallel tracks: passing beyond the two-vehicle grounds into the bodhisattva position, not falling to the śrāvaka ground
 
-If "arising as entry" sets the bodhisattva path's *starting point*, "two parallel tracks" sets its *relation* to the śrāvaka road — parallel, not sequential. The *Śāstra*, fascicle 23, poses the sharp question: since the bodhisattva fully possesses the thirty-seven factors (which the śrāvaka cultivates), why does he not fall into the śrāvaka's fruit?
+If "arising as entry" sets the bodhisattva path's *starting point*, "two parallel tracks" sets its *relation* to the śrāvaka road — parallel, not sequential. The *Śāstra*, fascicle 24, poses the sharp question: since the bodhisattva fully possesses the thirty-seven factors (which the śrāvaka cultivates), why does he not fall into the śrāvaka's fruit?
 
 > 問曰：若菩薩具足三十七品諸法者，云何不入聲聞法位？答曰：「具足」者，具足觀知而不取證，了了觀知，故名「具足」。……復次，我先說：「不捨眾生，以不可得空智和合故，不墮聲聞地。」[^4]
 >
@@ -184,13 +184,13 @@ This section clears away three misreadings that crowd close upon the thesis.
 
 [^1]: *Yogācārabhūmi-śāstra*, fascicle 35 (Bodhisattva-bhūmi, Chapter on the Arising of the Mind), T30n1579_p0480b25. Spoken by Maitreya, trans. Xuanzang. Collated against the CBETA digital canon.
 [^2]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes, the Abode of Arousing the Mind), T10n0279_p0084a26. Trans. Śikṣānanda.
-[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 26, T25n1509_p0256c16. By Nāgārjuna, trans. Kumārajīva.
-[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 23, T25n1509_p0235b21.
+[^3]: *Mahāprajñāpāramitā-śāstra*, fascicle 27, T25n1509_p0256c16. By Nāgārjuna, trans. Kumārajīva.
+[^4]: *Mahāprajñāpāramitā-śāstra*, fascicle 24, T25n1509_p0235b21.
 [^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 18, T25n1509_p0195c03.
 [^6]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 37 (Chapter on the Ten Grounds, the Seventh Ground, Far-Reaching), T10n0279_p0197b13.
 [^7]: *Yogācārabhūmi-śāstra*, fascicle 35 (Bodhisattva-bhūmi, Chapter on Lineage), T30n1579_p0478c12.
 [^8]: *Yogācārabhūmi-śāstra*, fascicle 35 (Bodhisattva-bhūmi, Chapter on the Arising of the Mind), T30n1579_p0480c06.
-[^9]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Merit of First Arising), T10n0279_p0089b01.
+[^9]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 17 (Chapter on the Merit of First Arising), T10n0279_p0089b01.
 
 ## References
 
@@ -198,7 +198,7 @@ This section clears away three misreadings that crowd close upon the thesis.
 
 - *Yogācārabhūmi-śāstra* (瑜伽師地論). Spoken by Maitreya, trans. Xuanzang. T30, no. 1579. (Bodhisattva-bhūmi: Chapter on Lineage; Chapter on the Arising of the Mind.)
 - *Avataṃsaka-sūtra*, 80-fascicle (大方廣佛華嚴經). Trans. Śikṣānanda. T10, no. 0279. (Chapters on the Ten Abodes, the Merit of First Arising, and the Ten Grounds.)
-- *Mahāprajñāpāramitā-śāstra* (大智度論). By Nāgārjuna, trans. Kumārajīva. T25, no. 1509. (Fascicles 18, 23, 26.)
+- *Mahāprajñāpāramitā-śāstra* (大智度論). By Nāgārjuna, trans. Kumārajīva. T25, no. 1509. (Fascicles 18, 24, 27.)
 
 ### II. Modern Scholarship
 
@@ -210,13 +210,13 @@ This section clears away three misreadings that crowd close upon the thesis.
 |---|---|---|
 | Arising has the first right vow for its nature; once aroused, entered awakening, counted among bodhisattvas; root of awakening | Yogācārabhūmi fasc. 35 (Arising) | T30n1579_p0480b25 |
 | Abode of Arousing: arouses bodhicitta on seeing the Buddha / hearing Dharma / seeing beings' suffering; seeks omniscience | Avataṃsaka fasc. 16 (Ten Abodes) | T10n0279_p0084a26 |
-| Compassion the root of the Buddha-path; long due for nirvāṇa yet not taking realization | Śāstra fasc. 26 | T25n1509_p0256c16 |
-| Fully knows yet does not take realization; not abandoning beings; does not fall to the śrāvaka ground | Śāstra fasc. 23 | T25n1509_p0235b21 |
+| Compassion the root of the Buddha-path; long due for nirvāṇa yet not taking realization | Śāstra fasc. 27 | T25n1509_p0256c16 |
+| Fully knows yet does not take realization; not abandoning beings; does not fall to the śrāvaka ground | Śāstra fasc. 24 | T25n1509_p0235b21 |
 | Passes beyond the two-vehicle grounds into the bodhisattva position; two vehicles' first arising seeks only escape; bodhisattva's from the first takes vast vows and compassion | Śāstra fasc. 18 | T25n1509_p0195c03 |
 | Prince simile: at first arising surpasses all śrāvakas/pratyekabuddhas; practises the real-limit yet does not realize it | Avataṃsaka fasc. 37 (Ten Grounds, 7th) | T10n0279_p0197b13 |
 | Twofold lineage; bodhisattva lineage unsurpassed; also realizes purity from cognitive-hindrance | Yogācārabhūmi fasc. 35 (Lineage) | T30n1579_p0478c12 |
 | First arising's right vow first and unsurpassed among world-transcending vows; arising is out-flow of compassion | Yogācārabhūmi fasc. 35 (Arising) | T30n1579_p0480c06 |
-| Merit of first arising exceeds teaching beings to attain the four fruits and pratyekabuddhahood; so the Tathāgata-lineage not be cut off | Avataṃsaka fasc. 16 (Merit of First Arising) | T10n0279_p0089b01 |
+| Merit of first arising exceeds teaching beings to attain the four fruits and pratyekabuddhahood; so the Tathāgata-lineage not be cut off | Avataṃsaka fasc. 17 (Merit of First Arising) | T10n0279_p0089b01 |
 
 ---
 

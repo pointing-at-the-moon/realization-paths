@@ -8,7 +8,7 @@ Then where does "suppress" turn to "sever," "worthy" to "noble"? The canon's ans
 
 > What are the ten? First, the Ground of Joy; second, the Ground of Stainlessness; third, the Light-Emitting Ground; fourth, the Ground of Blazing Wisdom; fifth, the Hard-to-Conquer Ground; sixth, the Manifest Ground; seventh, the Far-Reaching Ground; eighth, the Immovable Ground; ninth, the Ground of Good Wisdom; tenth, the Dharma-Cloud Ground. Sons of the Buddha! These ten grounds of the bodhisattva the buddhas of the three times have taught, will teach, and now teach.
 
-Joy, Stainlessness, Light-Emitting, Blazing Wisdom, Hard-to-Conquer, Manifest, Far-Reaching, Immovable, Good Wisdom, Dharma-Cloud—ten grounds, once again "taught, to be taught, and now taught" by all the buddhas. (Xuanzang's translation of the Daśabhūmika renders the first as "the Ground of Supreme Joy"—the same ground, a variant rendering; let the two stand together.) This chapter walks the first: the Ground of Joy.
+Joy, Stainlessness, Light-Emitting, Blazing Wisdom, Hard-to-Conquer, Manifest, Far-Reaching, Immovable, Good Wisdom, Dharma-Cloud—ten grounds, once again "taught, to be taught, and now taught" by all the buddhas. (Śīladharma's translation of the Daśabhūmika renders the first as "the Ground of Supreme Joy"—the same ground, a variant rendering; let the two stand together.) This chapter walks the first: the Ground of Joy.
 
 ### Why "Joy," of All Names
 

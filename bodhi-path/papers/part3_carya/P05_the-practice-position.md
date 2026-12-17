@@ -219,7 +219,7 @@ This section clears away four misreadings; the first two bear on the boundary of
 [^2]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Joy, T10n0279_p0102c22. This passage is also the substance-evidence for "the Practice of Joy = giving (dāna)."
 [^3]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 20 (Chapter on the Ten Practices, part 2), the Practice of Excellent Dharma, T10n0279_p0107b13.
 [^4]: *Mahāyāna-saṃgraha*, middle fascicle (Chapter on the Superior Mark of Entering Cause-and-Fruit), T31n1593_p0124c01. Composed by Asaṅga, trans. Paramārtha.
-[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 4 (explaining the first chapter, the sense of bodhisattva merit), T25n1509_p0087c25. Composed by Nāgārjuna, trans. Kumārajīva.
+[^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 4 (Gloss on the Initial Chapter: Explanation of the Bodhisattva, the Eighth), T25n1509_p0087c25. Composed by Nāgārjuna, trans. Kumārajīva.
 [^6]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Benefiting, T10n0279_p0103b08. Substance-evidence for the Practice of Benefiting = discipline (śīla).
 [^7]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Non-Opposition, T10n0279_p0103c22. Substance-evidence for the Practice of Non-Opposition = patience (kṣānti).
 [^8]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Indomitability, T10n0279_p0104a24. Substance-evidence for the Practice of Indomitability = vigour (vīrya).
