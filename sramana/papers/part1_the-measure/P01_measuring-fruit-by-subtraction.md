@@ -116,7 +116,7 @@ The third layer brings out a property unique to the subtractive ruler: direction
 >
 > *"The former follower-by-faith and follower-by-Dharma, upon reaching the sixteenth mind — the knowledge-of-the-type-of-the-path — is called 'abiding in the fruit,' no longer 'approaching.' The prior three approaches now abide as three fruits…"*
 
-"Abiding in the fruit, no longer approaching" — once the turn from *approach* to *fruit* is made, the change is directional and irreversible. Why can it not turn back? Precisely because it is a subtraction. The severed fetter is the *cessation-through-discrimination* "sustained by the uncontaminated acquisition-of-severance" (cited in 3.1) — an unconditioned reality; and the unconditioned neither arises nor ceases, hence offers no purchase for regression. The stream-enterer is "incapable of falling to lower destinies, bound for nibbāna" not because he has amassed some reservoir of merit (reservoirs deplete), but because those three walls stand permanently demolished, and *demolition itself cannot be undone.*
+"Abiding in the fruit, no longer approaching" — once the turn from *approach* to *fruit* is made, the change is directional and irreversible. Why can it not turn back? Precisely because it is a subtraction. The severed fetter is the *cessation-through-discrimination* "sustained by the uncontaminated acquisition-of-severance" (cited in 3.1) — an unconditioned reality; and the unconditioned neither arises nor ceases, hence offers no purchase for regression. The stream-enterer is incapable of falling to lower destinies, bound for nibbāna not because he has amassed some reservoir of merit (reservoirs deplete), but because those three walls stand permanently demolished, and *demolition itself cannot be undone.*
 
 By contrast, were fruit measured by experience, irreversibility could not be founded at all. Absorption regresses — today one enters the fourth jhāna, tomorrow, scattered, one cannot; experience fades — today luminous, tomorrow dull. Take a regressible thing as ruler, and the fruit becomes regressible with it; then the firm doctrinal constraint "the stream-enterer does not fall back" loses its ground. Only subtraction — measuring *fetters already permanently severed* — can sustain irreversibility in principle. This is the third irreplaceable advantage of severance over experience.
 
@@ -146,15 +146,15 @@ This section clears away three common misreadings bearing on the thesis.
 
 ## Notes
 
-[^1]: *Saṃyukta-āgama*, fascicle 29, T02n0099_p0205c02. Collated against the CBETA digital canon.
+[^1]: *Saṃyukta-āgama*, fascicle 29, T02n0099_p0205c01. Collated against the CBETA digital canon.
 [^2]: *Madhyama-āgama*, fascicle 21, T01n0026_p0563c12.
 [^3]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0128b13. By Vasubandhu, trans. Xuanzang.
 [^4]: The arahant's self-verification formula; Pāli *Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā*, in the *Anattalakkhaṇa-sutta* (SN 22.59; PTS: SN iii 66; Mahāsaṅgīti ed.). The Chinese Āgamas habitually render it 「我生已盡，梵行已立，所作已辦，不受後有」.
-[^5]: *Abhidharmakośa-bhāṣya*, fascicle 24, T29n1558_p0128b16. 擇滅 = *pratisaṃkhyā-nirodha*, the unconditioned cessation realized by the power of discriminating wisdom.
-[^6]: *Saṃyukta-āgama*, fascicle 14 (the Susīma sūtra), T02n0099_p0097a24.
+[^5]: *Abhidharmakośa-bhāṣya*, fascicle 24, T29n1558_p0128b14. 擇滅 = *pratisaṃkhyā-nirodha*, the unconditioned cessation realized by the power of discriminating wisdom.
+[^6]: *Saṃyukta-āgama*, fascicle 14 (the Susīma sūtra), T02n0099_p0097a19.
 [^7]: Ibid., T02n0099_p0097a21.
 [^8]: Ibid., T02n0099_p0097b06. The Pāli parallel to "first know the stability of phenomena, afterward nibbāna" is the Susīma-sutta (SN 12.70; PTS: SN ii 119–128); that Pāli source is not among the Pāli texts held for this edition.
-[^9]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0122c08.
+[^9]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0122c07.
 
 ## References
 
@@ -173,13 +173,13 @@ This section clears away three common misreadings bearing on the thesis.
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Four fruits defined head-on by severance / exhaustion | SĀ fasc. 29 | T02n0099_p0205c02 |
+| Four fruits defined head-on by severance / exhaustion | SĀ fasc. 29 | T02n0099_p0205c01 |
 | Names and number of the four fruits | MĀ fasc. 21 | T01n0026_p0563c12 |
 | Kośa quoting sūtra: once-returner = 3 fetters + thinning; non-returner = 5 lower fetters | Kośa fasc. 24 | T29n1558_p0128b13 |
-| Substance of the fruit = cessation-through-discrimination (unconditioned) | Kośa fasc. 24 | T29n1558_p0128b16 |
+| Substance of the fruit = cessation-through-discrimination (unconditioned) | Kośa fasc. 24 | T29n1558_p0128b14 |
 | Wisdom-liberated lack absorption / formless attainment | SĀ fasc. 14 (Susīma) | T02n0099_p0097a21, a24 |
 | "First the stability of phenomena, afterward nibbāna" | SĀ fasc. 14 (Susīma) | T02n0099_p0097b06 |
-| Sixteenth mind: abiding in fruit, no longer approaching | Kośa fasc. 23 | T29n1558_p0122c08 |
+| Sixteenth mind: abiding in fruit, no longer approaching | Kośa fasc. 23 | T29n1558_p0122c07 |
 | Arahant formula (Pāli) | SN 22.59 | PTS: SN iii 66 |
 
 ---

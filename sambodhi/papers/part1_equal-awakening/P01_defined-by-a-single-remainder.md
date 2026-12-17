@@ -118,7 +118,7 @@ Trivial as this seems, it already rules out the "addition" picture. Were equal-a
 
 ### 3.2 By practice: the withholding of the one-birth bodhisattva — marked by an "untaken realization"
 
-The second layer enters the paradoxical structure of *eka-jāti-pratibaddha* (2.2). On the ordinary imagining, the nearer one is to a Buddha, the more one "has realized"; yet the *Śāstra* defines the one-birth bodhisattva precisely by "has not realized the four truths, deliberately withholding." This means: the gap between equal-awakening and a Buddha lies not in some *deficiency* of "what equal-awakening has realized too little," but in a *reservation* — equal-awakening "holds back a realization it could take."
+The second layer enters the paradoxical structure of *eka-jāti-pratibaddha* (2.2). On the ordinary imagining, the nearer one is to a Buddha, the more one "has realized"; yet the *Śāstra* defines the one-birth bodhisattva precisely by "has not realized the four truths … deliberately withholding" (T25n1509_p0343c13). This means: the gap between equal-awakening and a Buddha lies not in some *deficiency* of "what equal-awakening has realized too little," but in a *reservation* — equal-awakening "holds back a realization it could take."
 
 This "withholding" turns "off by one" from a mere "gap of insufficient capacity" into "a gap governed by vow." Picture an artisan who already meets every condition for certification, yet declines to collect the certificate — not because he would fail the examination, but because he knows that once he holds a certain certificate he is sorted into a smaller trade ("becomes a pratyekabuddha"), while his ambition is for the greater matter ("for the sake of becoming a Buddha"); so he would rather, for now, not collect it. The one-birth bodhisattva's "withholding" is just this: to take the most readily takeable realization (the ultimate of the direct seeing of the four truths) is to land in a fruit of the two vehicles; for the full scope of buddhahood, he simply does not take it. So half of his "off by one" is *withheld* by himself.
 
@@ -162,7 +162,7 @@ This section clears away three common misreadings bearing on the thesis.
 
 ## VI. Conclusion
 
-**Essential restatement.** Equal-awakening as a position is marked not by an abundance surpassing the ten grounds, but by the "off by one" of a single remainder. Three layers support this: by name, "equal-awakening" *is* "equal yet not sublime," a threshold position on the near side of sublime-awakening, defined by the "not-yet-crossed" (3.1); by practice, the one-birth bodhisattva "cultivates the four absorptions through the eighteen distinctive attributes yet has not realized the four truths, deliberately withholding," marked by a realization "held untaken for buddhahood's sake" (3.2); by severance, equal-awakening's adamantine cognition "knows the end, not the beginning," what is lacking being precisely the last portion of the beginningless-nescience-ground, its beginning unexhausted, not wholly severed (3.3). All three are three faces of the same "one": the single step on the near side of the threshold, the single realization held back, the single portion of nescience unexhausted at its beginning.
+**Essential restatement.** Equal-awakening as a position is marked not by an abundance surpassing the ten grounds, but by the "off by one" of a single remainder. Three layers support this: by name, "equal-awakening" *is* "equal yet not sublime," a threshold position on the near side of sublime-awakening, defined by the "not-yet-crossed" (3.1); by practice, the one-birth bodhisattva cultivates the four absorptions through the eighteen distinctive attributes yet has not realized the four truths, deliberately withholding, marked by a realization "held untaken for buddhahood's sake" (3.2); by severance, equal-awakening's adamantine cognition knows the end, not the beginning, what is lacking being precisely the last portion of the beginningless-nescience-ground, its beginning unexhausted, not wholly severed (3.3). All three are three faces of the same "one": the single step on the near side of the threshold, the single realization held back, the single portion of nescience unexhausted at its beginning.
 
 **Guidance for practice.** The use of this paper for a practitioner is to correct a tendency to "measure the path's terminus by the feeling of nearness." One approaching the path's ultimate is most prone not to pride but to a kind of asymptotic anxiety — "so close, and yet forever a little short" — as if buddhahood were a limit untouchable however much merit is added. Equal-awakening's "off by one" is the remedy: the terminus of the path is not an infinitely divisible fraction but a determinate, final object that can be severed in a single thought. "Off by one" is not "short by an endless distance"; it is "short by this last one." Here the practitioner may learn the stature of the one-birth bodhisattva's "withholding" — not resting content and grasping at an easily-taken realization midway, but staying his hand for the larger matter; that "withholding" is not stagnation but the composure of one whose aim is the full measure.
 
@@ -170,16 +170,16 @@ This section clears away three common misreadings bearing on the thesis.
 
 ## Notes
 
-[^1]: *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經), fascicle 1, "Chapter on the Contemplation of the Worthies and Noble Ones," T24n1485_p1012b26. Trans. Zhu Fonian. Collated against the CBETA digital canon.
+[^1]: *Bodhisattva-keyūra-sūtra* (菩薩瓔珞本業經), fascicle 1, "Chapter on the Contemplation of the Worthies and Noble Ones," T24n1485_p1012b25. Trans. Zhu Fonian. Collated against the CBETA digital canon.
 [^2]: Ibid., "Chapter on the Exposition of Meaning," T24n1485_p1017a07.
 [^3]: *Mahāprajñāpāramitā-śāstra* (大智度論), fascicle 39, T25n1509_p0343c07. By Nāgārjuna, trans. Kumārajīva.
-[^4]: Ibid., gloss on "withholds, does not realize," same passage, T25n1509_p0343c07.
+[^4]: Ibid., gloss on "withholds, does not realize," same passage, T25n1509_p0343c13.
 [^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 40, T25n1509_p0350a12.
 [^6]: *Mahāprajñāpāramitā-śāstra*, fascicle 38, T25n1509_p0337b06.
-[^7]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 51, "Manifestation of the Tathāgata," T10n0279_p0270b13. Trans. Śikṣānanda. "One-birth-bound bodhisattva" is synonymous with *eka-jāti-pratibaddha*.
-[^8]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Exposition of Meaning" (the stainless-ground passage), T24n1485_p1018b09.
-[^9]: *Renwang Prajñāpāramitā-sūtra* (仁王般若波羅蜜經), fascicle 1, "Chapter on the Bodhisattva's Edification," T08n0245_p0826c22. Trans. Kumārajīva.
-[^10]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a08 (following p1022a06, "hence called the beginningless-nescience-ground"). [The sūtra's own "knows the end / knows both beginning and end" distinction is recorded as is; no ranking is imputed by the author.]
+[^7]: *Avataṃsaka-sūtra* (eighty-fascicle), fascicle 51, "Manifestation of the Tathāgata," T10n0279_p0270b14. Trans. Śikṣānanda. "One-birth-bound bodhisattva" is synonymous with *eka-jāti-pratibaddha*.
+[^8]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Exposition of Meaning" (the stainless-ground passage), T24n1485_p1018b02.
+[^9]: *Renwang Prajñāpāramitā-sūtra* (仁王般若波羅蜜經), fascicle 1, "Chapter on the Bodhisattva's Edification," T08n0245_p0826c15. Trans. Kumārajīva.
+[^10]: *Bodhisattva-keyūra-sūtra*, fascicle 2, "Chapter on the Great Assembly's Receiving the Teaching," T24n1485_p1022a08 (following "hence called the beginningless-nescience-ground" (1022a07)). [The sūtra's own "knows the end / knows both beginning and end" distinction is recorded as is; no ranking is imputed by the author.]
 [^11]: *Bodhisattva-keyūra-sūtra*, fascicle 1, "Chapter on the Contemplation of the Worthies and Noble Ones" (the sublime-awakening-ground passage), T24n1485_p1015c09.
 
 ## References
@@ -199,14 +199,14 @@ This section clears away three common misreadings bearing on the thesis.
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Six natures: equal- and sublime-awakening as the last two | Keyūra fasc. 1, Worthies | T24n1485_p1012b26 |
+| Six natures: equal- and sublime-awakening as the last two | Keyūra fasc. 1, Worthies | T24n1485_p1012b25 |
 | Forty-two grounds: stainless & sublime-awakening grounds appended after the ten grounds | Keyūra fasc. 2, Exposition | T24n1485_p1017a07 |
 | Eka-jāti-pratibaddha = four absorptions through eighteen attributes, four truths unrealized, withheld | Śāstra fasc. 39 | T25n1509_p0343c07 |
 | The name "bound by one birth" (known by signs, a Buddha in this life) | Śāstra fasc. 40 | T25n1509_p0350a12 |
 | Why only "one birth," not two or three | Śāstra fasc. 38 | T25n1509_p0337b06 |
-| One-birth-bound bodhisattva (ultimate-stage sequence) | Avataṃsaka (80) fasc. 51, Manifestation | T10n0279_p0270b13 |
-| Stainless ground = passed the ten grounds, enters adamantine samādhi, single-marked & markless | Keyūra fasc. 2, Exposition | T24n1485_p1018b09 |
-| "Mark of nescience's exhausting = diamond; markless mark of exhaustion = sarvajña" | Renwang fasc. 1, Edification | T08n0245_p0826c22 |
+| One-birth-bound bodhisattva (ultimate-stage sequence) | Avataṃsaka (80) fasc. 51, Manifestation | T10n0279_p0270b14 |
+| Stainless ground = passed the ten grounds, enters adamantine samādhi, single-marked & markless | Keyūra fasc. 2, Exposition | T24n1485_p1018b02 |
+| "Mark of nescience's exhausting = diamond; markless mark of exhaustion = sarvajña" | Renwang fasc. 1, Edification | T08n0245_p0826c15 |
 | Adamantine cognition knows the end, not the beginning; only a Buddha knows both | Keyūra fasc. 2, Great Assembly | T24n1485_p1022a08 |
 | Sublime-awakening ground; only a Buddha exhausts beings' root, beginning and end | Keyūra fasc. 1, Worthies | T24n1485_p1015c09 |
 

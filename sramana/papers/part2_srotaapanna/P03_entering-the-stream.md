@@ -34,7 +34,7 @@ The ten fetters have an order: five lower (identity-view, rite-grasping, doubt, 
 
 The thesis: the first three fall first not because they are light, but because what they obstruct is *setting out itself*. They are a cluster of *orientation-fetters* — obstructing not "how far one travels" but "whether the direction is right, whether one can depart at all." Identity-view misidentifies the subject of the walking (who practises?), doubt keeps one from daring or deciding to set out (does this road lead anywhere?), rite-grasping takes the wrong road (how should one walk?). Together they are precisely the three obstructions to "orienting correctly toward liberation"; while they stand, the fiercest exertion is only force applied in the wrong direction, or never setting out at all. To sever them is to calibrate the direction — and once direction is right, the stream-current image of "entering the stream" follows: one enters the proper current, moves with the flow, and though there be ups and downs, no longer reverses.
 
-This is the ground of the stream-enterer's "not falling to lower destinies, bound for nibbāna": not that his reservoir of merit is full, but that his *bearing* has been permanently calibrated. The subtraction's first wall takes down not some gross affliction, but *the possibility of taking the wrong road itself*. The paper argues accordingly: Section II presents the scriptural basis (the listing of the first three, the stream-enterer's marks, the stream-current gloss); Section III, the core argument, establishes in three layers why the first three are the severance of orientation (the orientation-structure of the three; the *Kośa*'s "they obstruct the trending toward liberation, hence only three are taught" as direct proof; the correspondence of the stream-image with orientation); Section IV again omits convergence; Section V offers corrections; Section VI concludes.
+This is the ground of the stream-enterer's not falling to lower destinies, bound for nibbāna: not that his reservoir of merit is full, but that his *bearing* has been permanently calibrated. The subtraction's first wall takes down not some gross affliction, but *the possibility of taking the wrong road itself*. The paper argues accordingly: Section II presents the scriptural basis (the listing of the first three, the stream-enterer's marks, the stream-current gloss); Section III, the core argument, establishes in three layers why the first three are the severance of orientation (the orientation-structure of the three; the *Kośa*'s "they obstruct the trending toward liberation, hence only three are taught" as direct proof; the correspondence of the stream-image with orientation); Section IV again omits convergence; Section V offers corrections; Section VI concludes.
 
 ## II. The Canonical Basis
 
@@ -54,7 +54,7 @@ Fascicle 15 (sūtra 396) develops it with the sunrise simile, and marks the cruc
 >
 > *"With these three fetters exhausted, one is called a stream-enterer, of the nature not to fall to bad destinies, certain of awakening… Though that noble disciple may, in the meantime, give rise to grief and pain… one does not see in that noble disciple a single thing unsevered capable of making him take birth back in this world."*
 
-The clause "may, in the meantime, give rise to grief and pain" is vital: the stream-enterer is not thereafter without sorrow or distress (that would be the experiential misreading); he still grieves, still suffers. But "no single thing unsevered remains capable of making him take birth back in this world" — no fetter lingers strong enough to pull him back upstream. Grief and pain are experience: they rise and fall. Orientation is severance: established, it does not regress. The canon keeps the two cleanly apart: the fruit lies not in the absence of grief but in the irreversibility of orientation.
+The clause "may, in the meantime, give rise to grief and pain" is vital: the stream-enterer is not thereafter without sorrow or distress (that would be the experiential misreading); he still grieves, still suffers. But no single thing unsevered remains capable of making him take birth back in this world — no fetter lingers strong enough to pull him back upstream. Grief and pain are experience: they rise and fall. Orientation is severance: established, it does not regress. The canon keeps the two cleanly apart: the fruit lies not in the absence of grief but in the irreversibility of orientation.
 
 ### 2.2 The stream-current image: the stream *is* the eightfold path
 
@@ -140,11 +140,11 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 ## Notes
 
-[^1]: *Saṃyukta-āgama*, fascicle 2 (sūtra 61), T02n0099_p0016a13. Collated against the CBETA digital canon.
+[^1]: *Saṃyukta-āgama*, fascicle 2 (sūtra 61), T02n0099_p0016a12. Collated against the CBETA digital canon.
 [^2]: *Saṃyukta-āgama*, fascicle 15 (sūtra 396), T02n0099_p0106c23. The passage of the sunrise-dispelling-darkness simile for gaining the Dharma-eye.
 [^3]: *Saṃyukta-āgama*, fascicle 30 (sūtra 843), T02n0099_p0215b16. The Buddha–Sāriputta dialogue glossing "stream / factors of stream-entry / stream-enterer." The XML interlinear marks: stream = sota, factor of stream-entry = sotāpattiyaṅga, stream-enterer = sotāpanna.
 [^4]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0123a28. By Vasubandhu, trans. Xuanzang.
-[^5]: *Abhidharmakośa-bhāṣya*, fascicle 21 (Chapter on the Latent Defilements, part 3), T29n1558_p0108c25. The verse and prose on the five lower fetters; "deluded as to the path and doubting the path, they obstruct the trending toward liberation, hence only three are taught" and "even if one could rise, by the first three one falls back, like jailers patrolling against escapees" are this paper's express commentarial warrant for the orientation-thesis.
+[^5]: *Abhidharmakośa-bhāṣya*, fascicle 21 (Chapter on the Latent Defilements, part 3), T29n1558_p0108c25. The verse and prose on the five lower fetters; "deluded as to the path and doubting the path, they obstruct the trending toward liberation, hence only three are taught" (0108c27) and "even if one could rise, by the first three one falls back, like jailers patrolling against escapees" (0109a03) are this paper's express commentarial warrant for the orientation-thesis.
 
 ## References
 
@@ -161,7 +161,7 @@ Closing through the approach-fruit grammar (continuing P02): the *approach of st
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Stream-enterer severs three fetters; not falling; trending to awakening; seven returns | SĀ fasc. 2, sūtra 61 | T02n0099_p0016a13 |
+| Stream-enterer severs three fetters; not falling; trending to awakening; seven returns | SĀ fasc. 2, sūtra 61 | T02n0099_p0016a12 |
 | Three fetters exhausted = stream-enterer; grief may still arise yet no regress; sunrise simile, Dharma-eye | SĀ fasc. 15, sūtra 396 | T02n0099_p0106c23 |
 | The stream = eightfold path; four factors of stream-entry; four unshakable confidences | SĀ fasc. 30, sūtra 843 | T02n0099_p0215b16 |
 | Uncontaminated paths = the stream; trending to nibbāna; fore-stream-enterer = first attainment | Kośa fasc. 23 | T29n1558_p0123a28 |

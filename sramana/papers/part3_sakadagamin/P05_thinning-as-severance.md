@@ -110,9 +110,9 @@ Closing through the approach-fruit grammar (continuing P02): the once-return *ap
 
 ## Notes
 
-[^1]: *Saṃyukta-āgama*, fascicle 29, T02n0099_p0205c02. From the four-fruit definition: "What is the fruit of the once-returner? The three fetters severed, and greed, hatred, delusion thinned." Collated against the CBETA digital canon.
-[^2]: *Saṃyukta-āgama*, fascicle 29 (Ānāpānasati context), T02n0099_p0209b09. The four-fruit fetter sequence; "the three fetters exhausted and greed-hatred-delusion thinned, one gains the once-return fruit."
-[^3]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0124a06. The nine-grade mechanism of the once-return approach and fruit: "advancing to sever the desire-realm's cultivation-defilements from the first grade through the fifth… if he severs the sixth, he becomes the once-return fruit… this is also named 'thinning greed-hatred-delusion,' because only the lower-grade greed-hatred-delusion remains." By Vasubandhu, trans. Xuanzang.
+[^1]: *Saṃyukta-āgama*, fascicle 29, T02n0099_p0205c03. From the four-fruit definition: "What is the fruit of the once-returner? The three fetters severed, and greed, hatred, delusion thinned." Collated against the CBETA digital canon.
+[^2]: *Saṃyukta-āgama*, fascicle 29 (Ānāpānasati context), T02n0099_p0209b08. The four-fruit fetter sequence; "the three fetters exhausted and greed-hatred-delusion thinned, one gains the once-return fruit" (0209b09).
+[^3]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0124a08. The nine-grade mechanism of the once-return approach and fruit: "advancing to sever the desire-realm's cultivation-defilements from the first grade through the fifth… if he severs the sixth, he becomes the once-return fruit… this is also named 'thinning greed-hatred-delusion,' because only the lower-grade greed-hatred-delusion remains." By Vasubandhu, trans. Xuanzang.
 
 ## References
 
@@ -129,9 +129,9 @@ Closing through the approach-fruit grammar (continuing P02): the once-return *ap
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Once-returner = three fetters severed, greed-hatred-delusion thinned (four-fruit definition) | SĀ fasc. 29 | T02n0099_p0205c02 |
-| Four-fruit fetter sequence; three exhausted + thinned = once-return fruit | SĀ fasc. 29 | T02n0099_p0209b09 |
-| Nine-grade cultivation-defilement; severing the sixth makes a once-returner; named thinning, only lower grade remaining | Kośa fasc. 24 | T29n1558_p0124a06 |
+| Once-returner = three fetters severed, greed-hatred-delusion thinned (four-fruit definition) | SĀ fasc. 29 | T02n0099_p0205c03 |
+| Four-fruit fetter sequence; three exhausted + thinned = once-return fruit | SĀ fasc. 29 | T02n0099_p0209b08 |
+| Nine-grade cultivation-defilement; severing the sixth makes a once-returner; named thinning, only lower grade remaining | Kośa fasc. 24 | T29n1558_p0124a08 |
 
 ## Cross-Reference Index
 

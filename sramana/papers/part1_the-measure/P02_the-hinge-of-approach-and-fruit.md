@@ -119,10 +119,10 @@ One point must be drawn out: why Paper 9, "the approach to the exhaustion of tai
 ## Notes
 
 [^1]: *Saṃyukta-āgama*, fascicle 20, T02n0099_p0143c14. Collated against the CBETA digital canon.
-[^2]: *Madhyama-āgama*, fascicle 30, T01n0026_p0616c24.
+[^2]: *Madhyama-āgama*, fascicle 30, T01n0026_p0616c23.
 [^3]: *Madhyama-āgama*, fascicle 55, T01n0026_p0771c04. Synonymous with fascicle 30 ([^2]) in a different recension: 趣 ("trending") = approach, 果證 ("fruit-realized") = fruit.
-[^4]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0122c08. By Vasubandhu, trans. Xuanzang.
-[^5]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0127a15. The same passage carries both "total eight noble persons, practising-approach and abiding-fruit each numbering four" and "though the names are eight the substances are five… the latter three fruits' approaches not separate from the prior fruit."
+[^4]: *Abhidharmakośa-bhāṣya*, fascicle 23 (Chapter on the Noble Ones), T29n1558_p0122c07. By Vasubandhu, trans. Xuanzang.
+[^5]: *Abhidharmakośa-bhāṣya*, fascicle 24 (Chapter on the Noble Ones, part 3), T29n1558_p0127a14. The same passage carries both "total eight noble persons, practising-approach and abiding-fruit each numbering four" (0127a15) and "though the names are eight the substances are five… the latter three fruits' approaches not separate from the prior fruit" (0127a17).
 
 ## References
 
@@ -141,10 +141,10 @@ One point must be drawn out: why Paper 9, "the approach to the exhaustion of tai
 | Point | Source | CBETA id |
 |---|---|---|
 | Four pairs, eight persons: approach paired rank-by-rank with fruit | SĀ fasc. 20 | T02n0099_p0143c14 |
-| Four pairs and eight persons (trending / fruit), recollection-of-Saṅgha | MĀ fasc. 30 | T01n0026_p0616c24 |
+| Four pairs and eight persons (trending / fruit), recollection-of-Saṅgha | MĀ fasc. 30 | T01n0026_p0616c23 |
 | Eight noble persons (trending / fruit-realized), other recension | MĀ fasc. 55 | T01n0026_p0771c04 |
-| Sixteenth path-moment: abiding in fruit, no longer approaching | Kośa fasc. 23 | T29n1558_p0122c08 |
-| Eight noble persons; eight names, five substances; later approach not separate from prior fruit | Kośa fasc. 24 | T29n1558_p0127a15 |
+| Sixteenth path-moment: abiding in fruit, no longer approaching | Kośa fasc. 23 | T29n1558_p0122c07 |
+| Eight noble persons; eight names, five substances; later approach not separate from prior fruit | Kośa fasc. 24 | T29n1558_p0127a14 |
 
 ## Cross-Reference Index
 
