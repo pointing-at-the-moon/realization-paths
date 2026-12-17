@@ -138,7 +138,7 @@ This section clears away three misreadings that crowd close upon the thesis; the
 
 ## Notes
 
-[^1]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a22. Trans. Śikṣānanda. Collated against the CBETA digital canon.
+[^1]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a20. Trans. Śikṣānanda. Collated against the CBETA digital canon.
 [^2]: *Bodhisattva-keyūra-sūtra* (Yingluo), lower fascicle (Chapter on Explaining the Meaning), T24n1485_p1017a25. Trans. Zhu Fonian. This line was cited and argued in BODHI-P02 (2.2, 3.2); this paper takes it as the textual-side hard fulcrum for "where position-non-regress begins."
 [^3]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a18.
 [^4]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes, the seventh Abode of Non-Regress), T10n0279_p0085a14.
@@ -158,7 +158,7 @@ This section clears away three misreadings that crowd close upon the thesis; the
 
 | Point | Source | CBETA id |
 |---|---|---|
-| Ten-abode names · headed by the Abode of Arousing the Mind | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a22 |
+| Ten-abode names · headed by the Abode of Arousing the Mind | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a20 |
 | The bodhisattva's dwelling equal to the dharma-realm and space · dwells in the Buddha-family of the three times · addressed as son of the Buddha | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a18 |
 | The seventh Abode of Non-Regress · hearing ten opposed propositions, the mind unregressing within the Buddha-dharma | Avataṃsaka fasc. 16, Ten Abodes, Non-Regress | T10n0279_p0085a14 |
 | One in the Abode of Arousing the Mind is a person of the advancing portion (regressing/advancing boundary) | Keyūra, lower, Explaining the Meaning | T24n1485_p1017a25 |

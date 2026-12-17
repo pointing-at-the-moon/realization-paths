@@ -139,7 +139,7 @@ This section clears away three misreadings; the first two bear on the boundary o
 
 ## Notes
 
-[^1]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a22. Trans. Śikṣānanda. Collated against the CBETA digital canon. Variant-name note: the fifth here reads "Endowment with Means" (具足方便住), a re-ordering of "Means-Endowment" (方便具足住); the ninth reads "the Prince" (王子住), an abbreviation of "Prince-of-the-Dharma" (法王子住), and the passage on the Abode of Consecration likewise reads "the Prince."
+[^1]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a20. Trans. Śikṣānanda. Collated against the CBETA digital canon. Variant-name note: the fifth here reads "Endowment with Means" (具足方便住), a re-ordering of "Means-Endowment" (方便具足住); the ninth reads "the Prince" (王子住), an abbreviation of "Prince-of-the-Dharma" (法王子住), and the passage on the Abode of Consecration likewise reads "the Prince."
 [^2]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes), T10n0279_p0084a18.
 [^3]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 16 (Chapter on the Ten Abodes, the tenth Abode of Consecration), T10n0279_p0085b26.
 
@@ -157,7 +157,7 @@ This section clears away three misreadings; the first two bear on the boundary o
 
 | Point | Source | CBETA id |
 |---|---|---|
-| The full list of the ten abodes (Arousing the Mind … Consecration) | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a22 |
+| The full list of the ten abodes (Arousing the Mind … Consecration) | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a20 |
 | The bodhisattva dwells in the Buddha-family of the three times · equal to the dharma-realm and space · addressed as son of the Buddha (frame) | Avataṃsaka fasc. 16, Ten Abodes | T10n0279_p0084a18 |
 | The Abode of Consecration accomplishes ten knowledges · bodily deeds, penetrations, three-times knowledge · even the Dharma-prince cannot know | Avataṃsaka fasc. 16, Ten Abodes, Consecration | T10n0279_p0085b26 |
 

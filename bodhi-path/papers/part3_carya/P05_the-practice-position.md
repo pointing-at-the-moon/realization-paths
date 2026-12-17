@@ -217,7 +217,7 @@ This section clears away four misreadings; the first two bear on the boundary of
 
 [^1]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices, part 1), T10n0279_p0102c16. Trans. Śikṣānanda. Collated against the CBETA digital canon. Variant-name note: the general listing reads "Practice of Indomitability, Practice of (Freedom-from-)Confusion," while the per-practice headings read "Practice of Indomitability" and "Practice of Freedom-from-Confusion" (橈 a variant of 撓); other recensions' (60-fascicle / separate translations) names such as "Practice of Non-Anger / Practice of Reverence" are not used in the 80-fascicle, set side by side without substitution.
 [^2]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Joy, T10n0279_p0102c22. This passage is also the substance-evidence for "the Practice of Joy = giving (dāna)."
-[^3]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 20 (Chapter on the Ten Practices, part 2), the Practice of Excellent Dharma, T10n0279_p0107b12.
+[^3]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 20 (Chapter on the Ten Practices, part 2), the Practice of Excellent Dharma, T10n0279_p0107b13.
 [^4]: *Mahāyāna-saṃgraha*, middle fascicle (Chapter on the Superior Mark of Entering Cause-and-Fruit), T31n1593_p0124c01. Composed by Asaṅga, trans. Paramārtha.
 [^5]: *Mahāprajñāpāramitā-śāstra*, fascicle 4 (explaining the first chapter, the sense of bodhisattva merit), T25n1509_p0087c25. Composed by Nāgārjuna, trans. Kumārajīva.
 [^6]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Benefiting, T10n0279_p0103b08. Substance-evidence for the Practice of Benefiting = discipline (śīla).
@@ -226,7 +226,7 @@ This section clears away four misreadings; the first two bear on the boundary of
 [^9]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Freedom-from-Confusion, T10n0279_p0104c05. Substance-evidence for the Practice of Freedom-from-Confusion = meditation (dhyāna, right mindfulness).
 [^10]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 19 (Chapter on the Ten Practices), the Practice of Excellent Manifestation, T10n0279_p0105a27. The literal wording is "the three deeds pure · abiding in non-attainment"; assignment to prajñā (wisdom) is an assignment-by-mark, detailed in Section V, Correction 2.
 [^11]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 20 (Chapter on the Ten Practices), the Practice of Truth, T10n0279_p0108a11. The close of the ten, marked by speech of sincerity-and-truth, the according of word and deed.
-[^12]: *Yogācārabhūmi-śāstra*, fascicle 36 (the Bodhisattva Ground of the Basic Section), T30n1579_p0485b18. Taught by Maitreya, trans. Xuanzang. The merit-and-wisdom division of the six perfections.
+[^12]: *Yogācārabhūmi-śāstra*, fascicle 36 (the Bodhisattva Ground of the Basic Section), T30n1579_p0485b17. Taught by Maitreya, trans. Xuanzang. The merit-and-wisdom division of the six perfections.
 [^13]: *Mahāprajñāpāramitā-śāstra*, fascicle 62 (explaining the Chapter on Illumination, the fortieth), T25n1509_p0496c04. The figure of prajñā as guide, the five perfections as the blind gaining eyes.
 [^14]: *Avataṃsaka-sūtra* (80-fascicle), fascicle 34 (Chapter on the Ten Grounds, the first Ground of Joy), T10n0279_p0183a20. "The perfection of giving in ascendancy at the first ground, the rest according to capacity and portion" — the starting-point of evidence for "the six run through the bodhisattva's whole course, one perfection in ascendancy per ground" (Section V, Correction 4).
 
@@ -254,10 +254,10 @@ This section clears away four misreadings; the first two bear on the boundary of
 | Practice of Indomitability = cultivating all vigour, not to trouble beings (vigour as substance) | Avataṃsaka fasc. 19, Ten Practices, Indomitability | T10n0279_p0104a24 |
 | Practice of Freedom-from-Confusion = accomplishing right mindfulness, mind undistracted (meditation as substance) | Avataṃsaka fasc. 19, Ten Practices, Freedom-from-Confusion | T10n0279_p0104c05 |
 | Practice of Excellent Manifestation = three deeds pure, abiding in non-attainment (prajñā by assignment-of-mark) | Avataṃsaka fasc. 19, Ten Practices, Excellent Manifestation | T10n0279_p0105a27 |
-| Practice of Excellent Dharma = a cool dharma-pool for beings (dharma-giving altruism) | Avataṃsaka fasc. 20, Ten Practices, Excellent Dharma | T10n0279_p0107b12 |
+| Practice of Excellent Dharma = a cool dharma-pool for beings (dharma-giving altruism) | Avataṃsaka fasc. 20, Ten Practices, Excellent Dharma | T10n0279_p0107b13 |
 | Practice of Truth = speech of sincerity-truth · word and deed according (close of the ten) | Avataṃsaka fasc. 20, Ten Practices, Truth | T10n0279_p0108a11 |
 | The six perfections listed (dāna śīla kṣānti vīrya dhyāna prajñā) | Mahāprajñāpāramitā-śāstra fasc. 4 | T25n1509_p0087c25 |
-| The merit-and-wisdom portions of the six (giving-discipline-patience merit · wisdom · vigour-meditation both) | Yogācārabhūmi fasc. 36, Bodhisattva Ground | T30n1579_p0485b18 |
+| The merit-and-wisdom portions of the six (giving-discipline-patience merit · wisdom · vigour-meditation both) | Yogācārabhūmi fasc. 36, Bodhisattva Ground | T30n1579_p0485b17 |
 | Prajñā as guide · the five apart from prajñā blind · with guide named gone to the far shore | Mahāprajñāpāramitā-śāstra fasc. 62, Illumination | T25n1509_p0496c04 |
 | The six one by one benefiting beings (giving-benefit · discipline-not-harming · patience-bearing insult · vigour-growing good destroying evil) so beings are tamed | Mahāyāna-saṃgraha, middle, Entering Cause-and-Fruit | T31n1593_p0124c01 |
 | First Ground of Joy · giving in ascendancy · the rest by capacity and portion (the six through the whole course) | Avataṃsaka fasc. 34, Ten Grounds, first ground | T10n0279_p0183a20 |
